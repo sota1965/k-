@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="少年野球の上腕骨小頭OCD：経験36か月・股関節内旋30°が閾値">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">小頭OCDの有病率とカットオフ</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="118.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">2.81%</text>
+<text x="118.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">有病率（24/853名）</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="320.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">36か月</text>
+<text x="320.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">野球経験のカットオフ</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="522.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">30°</text>
+<text x="522.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">非利き側股関節内旋のカットオフ（未満で関連）</text>
+<text x="24" y="162" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">9〜12歳853名の横断研究。因果は示されない</text>
+</svg>

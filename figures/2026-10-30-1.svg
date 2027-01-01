@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="競技復帰判定を段階的に組み立てる多領域フレームワーク">
+<rect width="640" height="436" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">逐次的・多領域RTP判定の4原則</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">前提能力</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">依存関係のある能力から順に評価</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">相補的評価</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">重複のない最小限の評価を選択</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">段階的特異性</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">競技負荷に近い曝露へ漸進</text>
+<path d="M 320 285 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="310" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="310" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="336" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">多領域統合</text>
+<text x="48" y="357" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">心理・負荷・文脈を含め最終判定</text>
+<text x="24" y="390" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">心理的準備と負荷耐容性は全期間を通じて縦断的に評価する</text>
+<text x="24" y="412" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">不一致所見は合否ではなく制限要因の特定に使う</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="筋筋膜性疼痛症候群に対する鍼・推拿・リハビリテーションの統合的管理">
+<rect width="640" height="414" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">提案された統合管理の概念的枠組み</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">鎮痛</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">鍼などで痛み・感受性を下げる</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">リリース</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">推拿などでこわばりを和らげる</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#31517d"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">再訓練</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">リハビリで可動性・筋力・運動制御</text>
+<path d="M 320 285 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="310" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="310" width="8" height="58" rx="4" fill="#b9b2a2"/>
+<text x="48" y="336" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">維持</text>
+<text x="48" y="357" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">セルフマネジメント</text>
+<text x="24" y="390" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">段階は必須の順序ではなく重なる治療優先度。前向き検証は未実施。</text>
+</svg>

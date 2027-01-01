@@ -9,148 +9,1068 @@
     --bg:#f6f4ef; --card:#fffdf8; --text:#26241f; --muted:#7a756a;
     --border:#e3ded2; --accent:#2e6f5e; --accent-soft:#e2efe9;
     --baseball:#b3541e; --acu:#2e6f5e; --sc:#31517d; --sports:#6d4a7a;
+    --chip-bg:#efe9da; --mark:#ffe9a8; --shadow:0 6px 20px rgba(0,0,0,.18);
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#171713; --card:#22221d; --text:#ece9e0; --muted:#a39d8f;
-      --border:#3a382f; --accent:#5cbfa3; --accent-soft:#22392f; }
+    :root:not([data-theme="light"]){ --bg:#171713; --card:#22221d; --text:#ece9e0; --muted:#a39d8f;
+      --border:#3a382f; --accent:#5cbfa3; --accent-soft:#22392f; --chip-bg:#2e2c24; --mark:#6b5a1e; }
   }
+  :root[data-theme="dark"]{ --bg:#171713; --card:#22221d; --text:#ece9e0; --muted:#a39d8f;
+    --border:#3a382f; --accent:#5cbfa3; --accent-soft:#22392f; --chip-bg:#2e2c24; --mark:#6b5a1e; }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
-    line-height:1.65;padding:20px 14px 110px}
+    line-height:1.65;padding:0 14px 110px}
   .wrap{max-width:680px;margin:0 auto}
-  h1{font-size:1.5rem;margin:8px 0 4px}
-  .sub{color:var(--muted);font-size:.85rem;margin:0 0 6px}
-  .count{color:var(--muted);font-size:.85rem;margin:14px 0 10px}
+  button{font-family:inherit}
+  /* topbar */
+  #topbar{position:sticky;top:0;z-index:30;background:var(--bg);
+    display:flex;align-items:center;gap:8px;padding:12px 0 10px;border-bottom:1px solid var(--border)}
+  #topbar h1{font-size:1.15rem;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .view-toggle{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
+  .view-toggle button{border:none;background:transparent;color:var(--muted);
+    padding:7px 13px;font-size:.85rem;cursor:pointer;font-weight:700}
+  .view-toggle button.sel{background:var(--accent);color:#fff}
+  .icon-btn{border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:999px;padding:7px 13px;font-size:.85rem;cursor:pointer}
+  .sub{color:var(--muted);font-size:.85rem;margin:12px 0 4px}
+  .count{color:var(--muted);font-size:.85rem;margin:10px 0}
+  .crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+  .crumb{background:var(--accent-soft);color:var(--accent);border-radius:999px;
+    padding:2px 10px;font-size:.8rem;font-weight:700}
+  .crumb button{border:none;background:none;color:inherit;cursor:pointer;padding:0 0 0 4px;font-weight:700}
+  /* shortcut sections */
+  .shortcut{margin:14px 0 4px}
+  .shortcut h2{font-size:.85rem;color:var(--muted);margin:0 0 6px;letter-spacing:.05em}
+  .nav-row{display:flex;align-items:center;gap:8px;width:100%;text-align:left;
+    background:var(--card);border:1px solid var(--border);border-radius:10px;
+    padding:9px 12px;margin:0 0 6px;cursor:pointer;color:var(--text);font-size:.9rem}
+  .nav-row .t{flex:1;font-weight:600}
+  .nav-row .d{color:var(--muted);font-size:.78rem;white-space:nowrap}
+  /* cards */
   .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
-    padding:16px 18px;margin:0 0 14px}
-  .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem;color:var(--muted);margin-bottom:8px}
+    padding:15px 17px;margin:0 0 12px;cursor:pointer}
+  .card:active{border-color:var(--accent)}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem;color:var(--muted);margin-bottom:7px}
   .badge{font-weight:700;color:#fff;border-radius:999px;padding:1px 10px;font-size:.75rem}
   .b-野球{background:var(--baseball)} .b-鍼灸{background:var(--acu)}
   .b-SC{background:var(--sc)} .b-スポーツ医学{background:var(--sports)}
-  .empty-badge{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
-  .title-ja{font-size:1.05rem;font-weight:700;margin:0 0 2px}
-  .title-en{font-size:.85rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
-  .journal{font-size:.82rem;color:var(--muted);margin:0 0 10px}
-  .fig{margin:4px 0 6px}
-  .fig img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px}
-  .sec{margin:10px 0 0}
-  .sec h3{font-size:.8rem;color:var(--accent);margin:0 0 3px;letter-spacing:.05em}
-  .sec p{margin:0;font-size:.92rem;white-space:pre-wrap}
-  .link{display:inline-block;margin-top:12px;font-size:.85rem;color:var(--accent);
-    text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:3px 14px}
-  .fab{position:fixed;right:18px;bottom:22px;z-index:20;background:var(--accent);color:#fff;
+  .fig-badge{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  .title-ja{font-size:1.03rem;font-weight:700;margin:0 0 2px}
+  .title-en{font-size:.83rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
+  .journal{font-size:.82rem;color:var(--muted);margin:0 0 8px}
+  .abstract{margin:0;font-size:.9rem}
+  .snippet{margin:8px 0 0;font-size:.85rem;color:var(--muted)}
+  mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
+  .tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .tag{background:var(--chip-bg);border:none;color:var(--text);border-radius:999px;
+    padding:2px 10px;font-size:.78rem;cursor:pointer}
+  .tag.sel{background:var(--accent);color:#fff;font-weight:700}
+  .card-actions{display:flex;gap:8px;margin-top:11px}
+  .mini-btn{border:1px solid var(--border);background:transparent;color:var(--muted);
+    border-radius:999px;padding:4px 12px;font-size:.8rem;cursor:pointer}
+  .mini-btn.on{color:var(--accent);border-color:var(--accent);font-weight:700}
+  .section-label{font-size:.9rem;color:var(--muted);margin:20px 0 8px;font-weight:700}
+  .none{color:var(--muted);text-align:center;padding:40px 0}
+  /* detail */
+  .back-btn{border:none;background:none;color:var(--accent);font-size:.95rem;
+    font-weight:700;cursor:pointer;padding:14px 0 6px}
+  .detail-title{font-size:1.25rem;font-weight:700;margin:4px 0 2px;line-height:1.45}
+  .fig{margin:12px 0 6px}
+  .fig img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px;cursor:zoom-in}
+  .fig figcaption{color:var(--muted);font-size:.78rem;text-align:center;margin-top:4px}
+  .sec{margin:16px 0 0}
+  .sec h3{font-size:.82rem;color:var(--accent);margin:0 0 4px;letter-spacing:.06em}
+  .sec p{margin:0;font-size:.95rem;white-space:pre-wrap}
+  .link{display:inline-block;margin-top:18px;font-size:.88rem;color:var(--accent);
+    text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:5px 16px}
+  .detail-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .prevnext{display:flex;gap:8px;margin-top:26px}
+  .prevnext button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:12px;padding:11px 8px;font-size:.88rem;cursor:pointer}
+  .prevnext button:disabled{opacity:.35}
+  .related-row{display:block;width:100%;text-align:left;background:var(--card);
+    border:1px solid var(--border);border-radius:10px;padding:10px 13px;margin:0 0 7px;
+    cursor:pointer;color:var(--text)}
+  .related-row .t{font-weight:600;font-size:.92rem}
+  .related-row .shared{color:var(--muted);font-size:.78rem;margin-top:2px}
+  /* FAB + panel */
+  .fab{position:fixed;right:18px;bottom:22px;z-index:40;background:var(--accent);color:#fff;
     border:none;border-radius:999px;padding:14px 22px;font-size:.95rem;font-weight:700;
-    box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+    box-shadow:var(--shadow);cursor:pointer}
   .fab .on{display:none}
   .fab.active .on{display:inline}
-  .panel{position:fixed;right:14px;bottom:84px;z-index:20;width:min(340px,calc(100vw - 28px));
+  .panel{position:fixed;right:14px;bottom:84px;z-index:40;width:min(350px,calc(100vw - 28px));
+    max-height:calc(100vh - 120px);overflow-y:auto;
     background:var(--card);border:1px solid var(--border);border-radius:16px;
     box-shadow:0 10px 32px rgba(0,0,0,.28);padding:16px;display:none}
   .panel.open{display:block}
-  .panel h2{font-size:.9rem;margin:0 0 10px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .panel h2{font-size:.88rem;margin:14px 0 8px}
+  .panel h2:first-child{margin-top:0}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
   .chip{border:1px solid var(--border);background:transparent;color:var(--text);
-    border-radius:999px;padding:6px 14px;font-size:.88rem;cursor:pointer}
+    border-radius:999px;padding:5px 13px;font-size:.86rem;cursor:pointer}
   .chip.sel{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
   .search{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;
     background:var(--bg);color:var(--text);font-size:.95rem}
-  .clear{margin-top:12px;width:100%;padding:9px;border:1px solid var(--border);
+  .mode-toggle{display:flex;gap:7px;margin-top:8px}
+  .sort-sel{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:10px;
+    background:var(--bg);color:var(--text);font-size:.92rem}
+  .panel-btn{margin-top:14px;width:100%;padding:10px;border:1px solid var(--accent);
+    background:var(--accent-soft);color:var(--accent);border-radius:10px;cursor:pointer;
+    font-size:.9rem;font-weight:700}
+  .clear{margin-top:9px;width:100%;padding:9px;border:1px solid var(--border);
     background:transparent;color:var(--muted);border-radius:10px;cursor:pointer;font-size:.88rem}
-  .none{color:var(--muted);text-align:center;padding:40px 0}
+  /* book view */
+  #book-view{display:none}
+  .book-toolbar{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+  .book-tool-btn{border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:999px;padding:7px 14px;font-size:.86rem;cursor:pointer}
+  .book-sheet{background:var(--card);border:1px solid var(--border);border-radius:6px;
+    box-shadow:var(--shadow);padding:28px 24px 22px;min-height:60vh}
+  .book-cover{text-align:center;padding:70px 10px}
+  .book-cover .ct{font-size:1.7rem;font-weight:700;margin:0 0 10px}
+  .book-cover .cs{color:var(--muted);font-size:.9rem}
+  .book-chapter{font-size:1.05rem;font-weight:700;margin:18px 0 8px;color:var(--accent)}
+  .book-chapter:first-child{margin-top:0}
+  .book-toc-row{display:flex;gap:8px;width:100%;text-align:left;background:none;border:none;
+    border-bottom:1px dotted var(--border);padding:8px 2px;cursor:pointer;color:var(--text);font-size:.92rem}
+  .book-toc-row .t{flex:1}
+  .book-toc-row .pg{color:var(--muted);font-size:.82rem}
+  .book-context{color:var(--muted);font-size:.8rem;margin:0 0 10px}
+  .book-page-no{text-align:center;color:var(--muted);font-size:.82rem;margin-top:22px}
+  .book-nav{display:flex;align-items:center;gap:8px;margin-top:14px}
+  .book-nav button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:12px;padding:12px 6px;font-size:.92rem;cursor:pointer}
+  .book-nav button:disabled{opacity:.35}
+  .book-jump{display:flex;gap:7px;align-items:center;margin-top:10px;justify-content:center;
+    color:var(--muted);font-size:.86rem}
+  .book-jump input{width:70px;padding:7px;border:1px solid var(--border);border-radius:8px;
+    background:var(--bg);color:var(--text);text-align:center;font-size:.92rem}
+  .book-jump button{border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:8px;padding:7px 14px;cursor:pointer}
+  /* overlays */
+  .overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);display:none;
+    align-items:flex-end;justify-content:center}
+  .overlay.open{display:flex}
+  .sheet{background:var(--card);color:var(--text);width:min(680px,100vw);max-height:88vh;
+    overflow-y:auto;border-radius:18px 18px 0 0;padding:20px 20px 28px}
+  .sheet h2{font-size:1.05rem;margin:0 0 12px}
+  .sheet pre{white-space:pre-wrap;font-size:.86rem;background:var(--bg);
+    border:1px solid var(--border);border-radius:10px;padding:12px;margin:0 0 12px}
+  .sheet .row-btn{display:block;width:100%;text-align:left;border:1px solid var(--border);
+    background:transparent;color:var(--text);border-radius:10px;padding:12px 14px;
+    margin:0 0 8px;font-size:.94rem;cursor:pointer}
+  #media-viewer{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.88);display:none;
+    flex-direction:column}
+  #media-viewer.open{display:flex}
+  #mv-bar{display:flex;justify-content:flex-end;gap:8px;padding:12px}
+  #mv-bar button{border:1px solid #666;background:#222;color:#fff;border-radius:999px;
+    padding:7px 16px;cursor:pointer;font-size:.9rem}
+  #mv-content{flex:1;overflow:auto;display:flex;align-items:flex-start;justify-content:center;padding:0 10px 20px}
+  #mv-content img{max-width:100%;height:auto;border-radius:10px;transform-origin:top center}
+  #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);
+    background:var(--text);color:var(--bg);border-radius:999px;padding:9px 20px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;white-space:nowrap}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>論文知見ノート</h1>
-  <p class="sub">週次新着論文チェックで報告した論文の知見を蓄積しています。いずれも抄録ベースの読み取りです。</p>
-  <p class="count" id="count"></p>
-  <div id="list"></div>
+  <div id="topbar">
+    <h1>論文知見ノート</h1>
+    <div class="view-toggle" role="tablist">
+      <button id="vt-list" class="sel" type="button">一覧表示</button>
+      <button id="vt-book" type="button">📖 本</button>
+    </div>
+    <button class="icon-btn" id="menu-btn" type="button">メニュー</button>
+  </div>
+
+  <!-- 一覧 -->
+  <main id="list-view">
+    <p class="sub">週次新着論文チェックで報告した論文の知見を蓄積しています。いずれも抄録ベースの読み取りです。カードを開くと詳しく読めます。</p>
+    <div id="shortcuts"></div>
+    <div class="crumbs" id="crumbs"></div>
+    <p class="count" id="count"></p>
+    <div id="list"></div>
+  </main>
+
+  <!-- 詳細 -->
+  <main id="detail-view" style="display:none"></main>
+
+  <!-- 本 -->
+  <main id="book-view">
+    <div class="book-toolbar">
+      <button class="book-tool-btn" id="book-tool-cover" type="button">表紙</button>
+      <button class="book-tool-btn" id="book-tool-toc" type="button">目次</button>
+      <button class="book-tool-btn" id="book-tool-search" type="button">🔍 検索</button>
+      <button class="book-tool-btn" id="book-tool-bookmarks" type="button">🔖 しおり</button>
+      <button class="book-tool-btn" id="book-tool-list" type="button">一覧表示へ</button>
+    </div>
+    <p class="book-context" id="book-context"></p>
+    <div class="book-sheet" id="book-sheet"></div>
+    <div class="book-nav">
+      <button id="book-prev" type="button">← 前へ</button>
+      <button id="book-next" type="button">次へ →</button>
+    </div>
+    <div class="book-jump">
+      <input id="book-page-input" type="number" min="1" inputmode="numeric" aria-label="ページ番号">
+      <span id="book-page-total">/ 0 ページ</span>
+      <button id="book-page-jump" type="button">開く</button>
+    </div>
+  </main>
 </div>
 
-<button class="fab" id="fab">絞り込み<span class="on"> ●</span></button>
+<button class="fab" id="fab" type="button">絞り込み<span class="on"> ●</span></button>
 <div class="panel" id="panel">
-  <h2>分野</h2>
-  <div class="chips" id="chips"></div>
   <h2>キーワード検索</h2>
-  <input class="search" id="search" type="search" placeholder="タイトル・概要・知見から検索">
-  <button class="clear" id="clear">絞り込みをリセット</button>
+  <input class="search" id="search" type="search" placeholder="タイトル・抄録・知見・タグから検索">
+  <div class="mode-toggle">
+    <button class="chip sel" id="mode-and" type="button">すべて含む</button>
+    <button class="chip" id="mode-or" type="button">どれか含む</button>
+  </div>
+  <h2>分野</h2>
+  <div class="chips" id="field-chips"></div>
+  <h2>タグで絞り込む</h2>
+  <div class="chips" id="tag-chips"></div>
+  <h2>並び替え</h2>
+  <select class="sort-sel" id="sort-sel">
+    <option value="new">報告日：新しい順</option>
+    <option value="old">報告日：古い順</option>
+    <option value="title">タイトル順</option>
+  </select>
+  <button class="panel-btn" id="excerpt-btn" type="button">この絞り込みで本を開く（抜粋集）</button>
+  <button class="clear" id="clear" type="button">絞り込みをリセット</button>
 </div>
+
+<div class="overlay" id="menu-overlay">
+  <div class="sheet">
+    <h2>メニュー</h2>
+    <button class="row-btn" id="menu-diag" type="button">🛠 診断情報</button>
+    <button class="row-btn" id="menu-theme" type="button">🌙 テーマ切替（自動／ライト／ダーク）</button>
+    <button class="row-btn" id="menu-export" type="button">⬇ データを書き出す（papers.json）</button>
+    <button class="row-btn" id="menu-close" type="button">閉じる</button>
+  </div>
+</div>
+
+<div class="overlay" id="diag-overlay">
+  <div class="sheet">
+    <h2>診断情報</h2>
+    <pre id="diag-text"></pre>
+    <button class="row-btn" id="diag-copy" type="button">コピー</button>
+    <button class="row-btn" id="diag-close" type="button">閉じる</button>
+  </div>
+</div>
+
+<div id="media-viewer">
+  <div id="mv-bar">
+    <button id="mv-zoom-out" type="button">−</button>
+    <button id="mv-zoom-in" type="button">＋</button>
+    <button id="mv-close" type="button">✕ 閉じる</button>
+  </div>
+  <div id="mv-content"></div>
+</div>
+
+<div id="toast"></div>
 
 <script>
+"use strict";
 const FIELDS = ["すべて","野球","鍼灸・あん摩","S&C","スポーツ医学"];
-let papers = [], field = "すべて", keyword = "";
+const CHAPTER_ORDER = ["野球","鍼灸・あん摩","S&C","スポーツ医学"];
+const LS = { pins:"pn_pins", bookmarks:"pn_bookmarks", recent:"pn_recent", theme:"pn_theme" };
 
+let papers = [];
+let byId = {};
+let state = {
+  view: "list",            // list | detail | book
+  field: "すべて",
+  keyword: "",
+  searchMode: "and",       // and | or
+  tags: [],                // selected tag filters (AND)
+  sort: "new",
+  detailId: null,
+  listScroll: 0,
+  book: { pages: [], index: -1, label: "", excerpt: false } // index -1=表紙, -2=目次/しおり/検索結果
+};
+let bookSpecial = null;    // {type:'toc'|'bookmarks'|'search', html} when index===-2
+let tagListOpen = false;
+
+/* ---------- storage ---------- */
+function lsGet(key, fallback){
+  try{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+  catch(e){ return fallback; }
+}
+function lsSet(key, v){ try{ localStorage.setItem(key, JSON.stringify(v)); }catch(e){} }
+let pins = lsGet(LS.pins, []);
+let bookmarks = lsGet(LS.bookmarks, []);
+let recent = lsGet(LS.recent, []);
+
+function recordRecent(id){
+  recent = [id].concat(recent.filter(x => x !== id)).slice(0, 20);
+  lsSet(LS.recent, recent);
+}
+function toggleIn(list, id){
+  const i = list.indexOf(id);
+  if(i === -1){ list.unshift(id); return true; }
+  list.splice(i, 1); return false;
+}
+
+/* ---------- theme ---------- */
+function applyTheme(){
+  const t = lsGet(LS.theme, "auto");
+  if(t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  else document.documentElement.removeAttribute("data-theme");
+}
+applyTheme();
+
+/* ---------- helpers ---------- */
+function esc(s){return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function badgeClass(f){
   if(f==="野球") return "b-野球";
   if(f==="鍼灸・あん摩") return "b-鍼灸";
   if(f==="S&C") return "b-SC";
   return "b-スポーツ医学";
 }
-function esc(s){return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+let toastTimer = null;
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
+}
+function paperTitle(p){ return p.title_ja || p.title_en || ""; }
 
-function render(){
-  const kw = keyword.trim().toLowerCase();
-  const shown = papers.filter(p=>{
-    if(field!=="すべて" && p.field!==field) return false;
-    if(!kw) return true;
-    const hay = [p.title_en,p.title_ja,p.journal,p.summary,p.findings,p.limitations,p.field_note].join(" ").toLowerCase();
-    return hay.includes(kw);
+/* ---------- search (備忘録の検索仕様に準拠) ---------- */
+const SEARCH_SYNONYM_GROUPS = [
+  ['肩が痛い','肩痛','肩関節痛','インピンジメント','腱板','五十肩','肩関節周囲炎'],
+  ['回旋筋腱板','ローテーターカフ','腱板'],
+  ['腰痛','腰が痛い','ぎっくり腰','腰部痛'],
+  ['膝痛','膝が痛い','膝前面痛','ランナー膝','ジャンパー膝'],
+  ['捻挫','足関節捻挫','足首不安定性'],
+  ['肉離れ','筋挫傷','ハムストリングス損傷'],
+  ['肘痛','野球肘','内側側副靱帯','肘内側','ucl'],
+  ['テニス肘','ゴルフ肘','肘外側','外側上顆'],
+  ['椎間板ヘルニア','ヘルニア','椎間板'],
+  ['股関節痛','鼠径部','グロインペイン'],
+  ['疼痛','痛み','痛い'],
+  ['関節唇','slap','labrum'],
+  ['投げる','投球','ピッチング','スローイング'],
+  ['打つ','バッティング','スイング'],
+  ['走る','ランニング','スプリント'],
+  ['ジャンプ','跳躍','プライオメトリクス','プライオ','ホップ','cmj'],
+  ['飛距離','打球速度','ヘッドスピード','バットスピード','打球初速'],
+  ['投手','ピッチャー'],
+  ['打者','バッター'],
+  ['球速','ボール速度'],
+  ['鍼','はり','針'],
+  ['ドライニードリング','トリガーポイント鍼','dry needling'],
+  ['灸','お灸','きゅう'],
+  ['マッサージ','あん摩','あんま'],
+  ['筋力トレーニング','レジスタンストレーニング','ウエイトトレーニング','筋トレ'],
+  ['筋肥大','筋肉量'],
+  ['競技復帰','復帰','return to sport','rts'],
+  ['前十字靱帯','acl'],
+  ['傷害予防','ケガ予防','怪我予防','予防'],
+  ['ストレッチ','ストレッチング'],
+  ['フォームローリング','フォームローラー'],
+  ['乳酸','血中乳酸'],
+  ['心拍変動','hrv'],
+  ['メタ解析','メタアナリシス','システマティックレビュー','系統的レビュー'],
+  ['ランダム化','rct','無作為化'],
+  ['超音波','エコー'],
+  ['電気刺激','電気鍼','鍼通電','パルス'],
+  ['衝撃波','体外衝撃波'],
+  ['疲労','疲れ'],
+  ['回復','リカバリー'],
+  ['モニタリング','ワークロード','投球量','投球数'],
+  ['基準値','正常値','カットオフ','閾値'],
+  ['少年野球','ユース','思春期'],
+  ['高校野球','高校生'],
+  ['大学野球','大学生'],
+  ['プロ野球','プロ','mlb']
+];
+const SEARCH_SYNONYM_MAP = (() => {
+  const map = {};
+  SEARCH_SYNONYM_GROUPS.forEach(group => {
+    group.forEach(term => {
+      const key = term.toLowerCase();
+      if(!map[key]) map[key] = [];
+      group.forEach(other => {
+        const o = other.toLowerCase();
+        if(o !== key && map[key].indexOf(o) === -1) map[key].push(o);
+      });
+    });
   });
-  document.getElementById("count").textContent =
-    shown.length + " 件" + (shown.length!==papers.length ? "（全 " + papers.length + " 件中）" : "");
-  document.getElementById("fab").classList.toggle("active", field!=="すべて" || !!kw);
-  const list = document.getElementById("list");
-  if(!shown.length){ list.innerHTML = '<p class="none">該当する論文がありません</p>'; return; }
-  list.innerHTML = shown.map(p=>{
-    const hasDetail = (p.summary||"").trim() || (p.findings||"").trim();
-    let h = '<article class="card">';
-    h += '<div class="meta"><span class="badge '+badgeClass(p.field)+'">'+esc(p.field)+'</span>';
-    h += '<span>'+esc(p.report_date)+' 報告</span>';
-    if(!hasDetail) h += '<span class="badge empty-badge">要点未記入</span>';
-    h += '</div>';
-    if(p.title_ja) h += '<p class="title-ja">'+esc(p.title_ja)+'</p>';
-    h += '<p class="title-en">'+esc(p.title_en)+'</p>';
-    if(p.journal) h += '<p class="journal">'+esc(p.journal)+'</p>';
-    if(p.figure) h += '<div class="fig"><img src="'+esc(p.figure)+'" alt="図解：'+esc(p.title_ja||p.title_en)+'" loading="lazy"></div>';
-    if(p.summary) h += '<div class="sec"><h3>概要</h3><p>'+esc(p.summary)+'</p></div>';
-    if(p.findings) h += '<div class="sec"><h3>知見</h3><p>'+esc(p.findings)+'</p></div>';
-    if(p.limitations) h += '<div class="sec"><h3>限界・注意点</h3><p>'+esc(p.limitations)+'</p></div>';
-    if(p.field_note) h += '<div class="sec"><h3>現場への読み替え</h3><p>'+esc(p.field_note)+'</p></div>';
-    if(p.url) h += '<a class="link" href="'+esc(p.url)+'" target="_blank" rel="noopener">論文リンク</a>';
-    h += '</article>';
-    return h;
-  }).join("");
+  return map;
+})();
+function normalizeSearchText(t){
+  return String(t || '').toLowerCase().replace(/[！-～]/g, c =>
+    String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/　/g, ' ');
+}
+const SEARCH_STRIP_SUFFIXES = [
+  'のやり方','やり方','使い方','方法','仕方','のコツ','コツ',
+  'どうすればいい','どうすれば','どうしたらいい','どうしたら','どうする','どうやる',
+  'できない','できなくて','できなく','したい','について','とは',
+  '改善方法','治し方','対処法','対策','のとき','とき','場合','改善','解消'
+];
+function stripSearchSuffix(token){
+  let t = token.replace(/^[、。？?！!・]+|[、。？?！!・]+$/g, '');
+  let changed = true;
+  while(changed){
+    changed = false;
+    for(const suf of SEARCH_STRIP_SUFFIXES){
+      if(t.length > suf.length && t.slice(-suf.length) === suf){
+        t = t.slice(0, -suf.length); changed = true; break;
+      }
+    }
+    if(!changed && t.length >= 3 && /[はがをにへでとのも]$/.test(t) && !SEARCH_SYNONYM_MAP[t]){
+      t = t.slice(0, -1); changed = true;
+    }
+  }
+  return t;
+}
+function parseSearchQuery(q){
+  const parsed = [], seen = {};
+  function pushKeyword(word){
+    if(!word || seen[word]) return;
+    seen[word] = true;
+    parsed.push({ input: word, syn: (SEARCH_SYNONYM_MAP[word] || []).slice() });
+  }
+  normalizeSearchText(q).split(/\s+/).filter(Boolean).forEach(raw => {
+    const token = stripSearchSuffix(raw);
+    if(!token) return;
+    if(SEARCH_SYNONYM_MAP[token] || token.length <= 2){ pushKeyword(token); return; }
+    const parts = token.split(/[ののがはをにへでと]/).map(stripSearchSuffix).filter(x =>
+      x.length >= 2 || '肩腰膝肘首股足手腕指胸腹背頭'.indexOf(x) !== -1);
+    if(parts.length >= 2){ parts.forEach(pushKeyword); return; }
+    pushKeyword(token);
+  });
+  return parsed;
+}
+function haystack(p){
+  return normalizeSearchText([
+    p.title_en, p.title_ja, p.journal, p.field, (p.tags||[]).join(" "),
+    p.abstract_ja, p.summary, p.findings, p.limitations, p.field_note
+  ].join(" "));
+}
+/* returns {match:bool, exact:bool} ; exact=false means matched only via synonyms */
+function matchSearch(p, keywords){
+  if(!keywords.length) return { match:true, exact:true };
+  const hay = haystack(p);
+  const results = keywords.map(kw => {
+    if(hay.includes(kw.input)) return 2;                    // exact
+    if(kw.syn.some(s => hay.includes(s))) return 1;        // synonym only
+    return 0;
+  });
+  if(state.searchMode === "and"){
+    if(results.some(r => r === 0)) return { match:false, exact:false };
+    return { match:true, exact: results.every(r => r === 2) };
+  }else{
+    if(results.every(r => r === 0)) return { match:false, exact:false };
+    return { match:true, exact: results.some(r => r === 2) };
+  }
+}
+function highlight(text, keywords){
+  let out = esc(text);
+  const terms = [];
+  keywords.forEach(kw => { terms.push(kw.input); kw.syn.forEach(s => terms.push(s)); });
+  terms.sort((a,b) => b.length - a.length);
+  terms.forEach(term => {
+    if(!term) return;
+    const re = new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+    out = out.replace(re, m => "<mark>" + m + "</mark>");
+  });
+  return out;
+}
+function snippet(p, keywords){
+  const src = [p.abstract_ja, p.findings, p.summary].filter(Boolean).join(" ");
+  const norm = normalizeSearchText(src);
+  let pos = -1;
+  for(const kw of keywords){
+    pos = norm.indexOf(kw.input);
+    if(pos === -1){ for(const s of kw.syn){ pos = norm.indexOf(s); if(pos !== -1) break; } }
+    if(pos !== -1) break;
+  }
+  if(pos === -1) return "";
+  const start = Math.max(0, pos - 30);
+  const text = (start > 0 ? "…" : "") + src.slice(start, start + 110) + (start + 110 < src.length ? "…" : "");
+  return highlight(text, keywords);
 }
 
-const chips = document.getElementById("chips");
-FIELDS.forEach(f=>{
-  const b = document.createElement("button");
-  b.className = "chip" + (f===field ? " sel" : "");
-  b.textContent = f;
-  b.onclick = ()=>{
-    field = f;
-    chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("sel", c.textContent===f));
-    render();
-  };
-  chips.appendChild(b);
-});
-document.getElementById("search").addEventListener("input", e=>{ keyword = e.target.value; render(); });
-document.getElementById("clear").onclick = ()=>{
-  field = "すべて"; keyword = "";
-  document.getElementById("search").value = "";
-  chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("sel", c.textContent==="すべて"));
-  render();
-};
-document.getElementById("fab").onclick = ()=> document.getElementById("panel").classList.toggle("open");
+/* ---------- filtering / sorting ---------- */
+function sortedPapers(list){
+  const arr = list.slice();
+  if(state.sort === "old") arr.sort((a,b) => a.report_date.localeCompare(b.report_date) || a.id.localeCompare(b.id));
+  else if(state.sort === "title") arr.sort((a,b) => paperTitle(a).localeCompare(paperTitle(b), "ja"));
+  else arr.sort((a,b) => b.report_date.localeCompare(a.report_date) || b.id.localeCompare(a.id));
+  return arr;
+}
+function filteredPapers(){
+  const keywords = parseSearchQuery(state.keyword);
+  const exact = [], fuzzy = [];
+  papers.forEach(p => {
+    if(state.field !== "すべて" && p.field !== state.field) return;
+    if(state.tags.length && !state.tags.every(t => (p.tags||[]).includes(t))) return;
+    const m = matchSearch(p, keywords);
+    if(!m.match) return;
+    (m.exact ? exact : fuzzy).push(p);
+  });
+  return { exact: sortedPapers(exact), fuzzy: sortedPapers(fuzzy), keywords };
+}
+function filterActive(){
+  return state.field !== "すべて" || state.keyword.trim() !== "" || state.tags.length > 0;
+}
+function allTags(){
+  const counts = {};
+  papers.forEach(p => (p.tags||[]).forEach(t => counts[t] = (counts[t]||0) + 1));
+  return Object.keys(counts).map(t => ({ tag:t, count:counts[t] }))
+    .sort((a,b) => b.count - a.count || a.tag.localeCompare(b.tag, "ja"));
+}
 
+/* ---------- list view ---------- */
+function cardHtml(p, keywords){
+  let h = '<article class="card" data-open="' + esc(p.id) + '">';
+  h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
+  h += '<span>' + esc(p.report_date) + ' 報告</span>';
+  if(p.figure) h += '<span class="badge fig-badge">📊 図解あり</span>';
+  if(pins.includes(p.id)) h += '<span>📌</span>';
+  if(bookmarks.includes(p.id)) h += '<span>🔖</span>';
+  h += '</div>';
+  if(p.title_ja) h += '<p class="title-ja">' + highlight(p.title_ja, keywords) + '</p>';
+  h += '<p class="title-en">' + esc(p.title_en) + '</p>';
+  if(p.journal) h += '<p class="journal">' + esc(p.journal) + '</p>';
+  const abs = p.abstract_ja || p.summary || "";
+  if(abs) h += '<p class="abstract">' + highlight(abs, keywords) + '</p>';
+  if(keywords.length){
+    const sn = snippet(p, keywords);
+    if(sn) h += '<p class="snippet">' + sn + '</p>';
+  }
+  if((p.tags||[]).length){
+    h += '<div class="tag-row">' + p.tags.map(t =>
+      '<button type="button" class="tag' + (state.tags.includes(t) ? " sel" : "") +
+      '" data-tag="' + esc(t) + '">#' + esc(t) + '</button>').join("") + '</div>';
+  }
+  h += '<div class="card-actions">';
+  h += '<button type="button" class="mini-btn' + (pins.includes(p.id) ? " on" : "") +
+       '" data-pin="' + esc(p.id) + '">📌 ピン留め</button>';
+  h += '<button type="button" class="mini-btn' + (bookmarks.includes(p.id) ? " on" : "") +
+       '" data-bookmark="' + esc(p.id) + '">🔖 しおり</button>';
+  h += '</div></article>';
+  return h;
+}
+function navRowHtml(p){
+  return '<button type="button" class="nav-row" data-open="' + esc(p.id) + '">' +
+    '<span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>' +
+    '<span class="t">' + esc(paperTitle(p)) + '</span>' +
+    '<span class="d">' + esc(p.report_date) + '</span></button>';
+}
+function renderShortcuts(){
+  const wrap = document.getElementById("shortcuts");
+  if(filterActive()){ wrap.innerHTML = ""; return; }
+  let h = "";
+  const pinned = pins.map(id => byId[id]).filter(Boolean);
+  if(pinned.length){
+    h += '<div class="shortcut"><h2>📌 ピン留め</h2>' + pinned.map(navRowHtml).join("") + '</div>';
+  }
+  const rec = recent.slice(0, 5).map(id => byId[id]).filter(Boolean);
+  if(rec.length){
+    h += '<div class="shortcut"><h2>最近見た</h2>' + rec.map(navRowHtml).join("") + '</div>';
+  }
+  const bm = bookmarks.map(id => byId[id]).filter(Boolean);
+  if(bm.length){
+    h += '<div class="shortcut"><h2>🔖 しおり（' + bm.length + '件）</h2>' + bm.map(navRowHtml).join("") + '</div>';
+  }
+  wrap.innerHTML = h;
+}
+function renderCrumbs(){
+  const wrap = document.getElementById("crumbs");
+  const chips = [];
+  if(state.keyword.trim()) chips.push({ label: "「" + state.keyword.trim() + "」の検索結果", clear: "keyword" });
+  if(state.field !== "すべて") chips.push({ label: state.field, clear: "field" });
+  state.tags.forEach(t => chips.push({ label: "#" + t, clear: "tag:" + t }));
+  wrap.innerHTML = chips.map(c =>
+    '<span class="crumb">' + esc(c.label) +
+    '<button type="button" data-clear="' + esc(c.clear) + '" aria-label="解除">✕</button></span>').join("");
+}
+function renderList(){
+  renderShortcuts();
+  renderCrumbs();
+  const { exact, fuzzy, keywords } = filteredPapers();
+  const total = exact.length + fuzzy.length;
+  document.getElementById("count").textContent =
+    total + " 件" + (total !== papers.length ? "（全 " + papers.length + " 件中）" : "");
+  document.getElementById("fab").classList.toggle("active", filterActive());
+  const list = document.getElementById("list");
+  if(!total){ list.innerHTML = '<p class="none">該当する論文がありません</p>'; return; }
+  let h = exact.map(p => cardHtml(p, keywords)).join("");
+  if(fuzzy.length){
+    h += '<p class="section-label">ゆれあり（類義語・表記ゆれで当たったもの）</p>';
+    h += fuzzy.map(p => cardHtml(p, keywords)).join("");
+  }
+  list.innerHTML = h;
+}
+
+/* ---------- detail view ---------- */
+function detailHtml(p, opts){
+  opts = opts || {};
+  let h = "";
+  h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
+  h += '<span>' + esc(p.report_date) + ' 報告</span></div>';
+  if(p.title_ja) h += '<p class="detail-title">' + esc(p.title_ja) + '</p>';
+  h += '<p class="title-en">' + esc(p.title_en) + '</p>';
+  if(p.journal) h += '<p class="journal">' + esc(p.journal) + '</p>';
+  if((p.tags||[]).length){
+    h += '<div class="tag-row">' + p.tags.map(t =>
+      '<button type="button" class="tag" data-tag="' + esc(t) + '">#' + esc(t) + '</button>').join("") + '</div>';
+  }
+  if(p.figure){
+    h += '<figure class="fig"><img src="' + esc(p.figure) + '" alt="図解：' +
+      esc(paperTitle(p)) + '" data-zoom="' + esc(p.figure) + '">' +
+      '<figcaption>図解（タップで拡大）</figcaption></figure>';
+  }
+  const secs = [
+    ["抄録要約", p.abstract_ja],
+    ["概要", p.summary],
+    ["知見", p.findings],
+    ["限界・注意点", p.limitations],
+    ["現場への読み替え", p.field_note]
+  ];
+  secs.forEach(([label, body]) => {
+    if(body && body.trim())
+      h += '<div class="sec"><h3>' + label + '</h3><p>' + esc(body) + '</p></div>';
+  });
+  if(p.url) h += '<a class="link" href="' + esc(p.url) + '" target="_blank" rel="noopener">論文リンク</a>';
+  h += '<div class="detail-actions">';
+  h += '<button type="button" class="mini-btn' + (pins.includes(p.id) ? " on" : "") +
+       '" data-pin="' + esc(p.id) + '">📌 ピン留め</button>';
+  h += '<button type="button" class="mini-btn' + (bookmarks.includes(p.id) ? " on" : "") +
+       '" data-bookmark="' + esc(p.id) + '">🔖 しおり</button>';
+  h += '</div>';
+  if(!opts.noRelated){
+    const rel = relatedPapers(p);
+    if(rel.length){
+      h += '<div class="sec"><h3>関連論文（タグが重なるもの）</h3>';
+      h += rel.map(r =>
+        '<button type="button" class="related-row" data-open="' + esc(r.paper.id) + '">' +
+        '<span class="t">' + esc(paperTitle(r.paper)) + '</span>' +
+        '<div class="shared">共通タグ: ' + r.shared.map(t => "#" + esc(t)).join(" ") +
+        ' ／ ' + esc(r.paper.report_date) + ' 報告</div></button>').join("");
+      h += '</div>';
+    }
+  }
+  return h;
+}
+function relatedPapers(p){
+  const mine = new Set(p.tags || []);
+  if(!mine.size) return [];
+  return papers.filter(q => q.id !== p.id)
+    .map(q => ({ paper: q, shared: (q.tags||[]).filter(t => mine.has(t)) }))
+    .filter(r => r.shared.length)
+    .sort((a,b) => b.shared.length - a.shared.length ||
+      b.paper.report_date.localeCompare(a.paper.report_date))
+    .slice(0, 6);
+}
+function openDetail(id, pushHash){
+  const p = byId[id];
+  if(!p) return;
+  if(state.view === "list") state.listScroll = window.scrollY;
+  state.view = "detail";
+  state.detailId = id;
+  recordRecent(id);
+  const { exact, fuzzy } = filteredPapers();
+  const order = exact.concat(fuzzy);
+  const idx = order.findIndex(q => q.id === id);
+  const prev = idx > 0 ? order[idx - 1] : null;
+  const next = idx !== -1 && idx < order.length - 1 ? order[idx + 1] : null;
+  let h = '<button type="button" class="back-btn" id="detail-back">← 一覧へ戻る</button>';
+  h += detailHtml(p);
+  h += '<div class="prevnext">' +
+    '<button type="button" id="detail-prev"' + (prev ? ' data-open="' + esc(prev.id) + '"' : " disabled") + '>← 前の論文</button>' +
+    '<button type="button" id="detail-next"' + (next ? ' data-open="' + esc(next.id) + '"' : " disabled") + '>次の論文 →</button></div>';
+  const dv = document.getElementById("detail-view");
+  dv.innerHTML = h;
+  showView("detail");
+  window.scrollTo(0, 0);
+  document.getElementById("detail-back").onclick = () => {
+    showView("list");
+    renderList();
+    window.scrollTo(0, state.listScroll);
+    if(location.hash) history.pushState(null, "", location.pathname + location.search);
+  };
+  if(pushHash !== false) history.pushState(null, "", "#p=" + encodeURIComponent(id));
+}
+
+/* ---------- book view ---------- */
+function buildBookPages(excerpt){
+  let pages, label;
+  if(excerpt){
+    const { exact, fuzzy } = filteredPapers();
+    pages = exact.concat(fuzzy).map(p => ({ paper: p, chapter: "抜粋集" }));
+    label = "抜粋集（絞り込み " + pages.length + "件）";
+  }else{
+    pages = [];
+    CHAPTER_ORDER.forEach(field => {
+      sortedPapers(papers.filter(p => p.field === field))
+        .forEach(p => pages.push({ paper: p, chapter: field }));
+    });
+    label = "全 " + pages.length + " 件";
+  }
+  state.book = { pages, index: -1, label, excerpt: !!excerpt };
+  bookSpecial = null;
+}
+function bookPageIndexOfId(id){
+  return state.book.pages.findIndex(pg => pg.paper.id === id);
+}
+function renderBook(){
+  const sheet = document.getElementById("book-sheet");
+  const ctx = document.getElementById("book-context");
+  const total = state.book.pages.length;
+  document.getElementById("book-page-total").textContent = "/ " + total + " ページ";
+  const idx = state.book.index;
+  document.getElementById("book-prev").disabled = idx <= -1;
+  document.getElementById("book-next").disabled = idx >= total - 1;
+  if(idx === -1){
+    ctx.textContent = "";
+    sheet.innerHTML = '<div class="book-cover"><p class="ct">論文知見ノート</p>' +
+      '<p class="cs">週次新着論文チェックの蓄積<br>' + esc(state.book.label) +
+      '<br>いずれも抄録ベースの読み取りです</p></div>';
+    return;
+  }
+  if(idx === -2 && bookSpecial){
+    ctx.textContent = bookSpecial.title;
+    sheet.innerHTML = bookSpecial.html;
+    return;
+  }
+  const pg = state.book.pages[idx];
+  if(!pg) return;
+  ctx.textContent = pg.chapter + " ／ " + (idx + 1) + " / " + total + " ページ";
+  sheet.innerHTML = detailHtml(pg.paper) +
+    '<p class="book-page-no">— ' + (idx + 1) + ' —</p>';
+  document.getElementById("book-page-input").value = idx + 1;
+}
+function bookGo(index){
+  const total = state.book.pages.length;
+  state.book.index = Math.max(-1, Math.min(total - 1, index));
+  if(state.book.index >= 0){
+    bookSpecial = null;
+    recordRecent(state.book.pages[state.book.index].paper.id);
+  }
+  renderBook();
+  window.scrollTo(0, 0);
+}
+function bookTocHtml(){
+  let h = "";
+  const rec = recent.slice(0, 3).map(id => byId[id]).filter(Boolean);
+  if(rec.length){
+    h += '<p class="book-chapter">読みかけ（最近見た）</p>';
+    h += rec.map(p => {
+      const i = bookPageIndexOfId(p.id);
+      return i === -1 ? "" :
+        '<button type="button" class="book-toc-row" data-book-go="' + i + '">' +
+        '<span class="t">' + esc(paperTitle(p)) + '</span><span class="pg">' + (i+1) + '</span></button>';
+    }).join("");
+  }
+  let lastChapter = null;
+  state.book.pages.forEach((pg, i) => {
+    if(pg.chapter !== lastChapter){
+      lastChapter = pg.chapter;
+      const count = state.book.pages.filter(x => x.chapter === pg.chapter).length;
+      h += '<p class="book-chapter">' + esc(pg.chapter) + '（' + count + '件）</p>';
+    }
+    h += '<button type="button" class="book-toc-row" data-book-go="' + i + '">' +
+      '<span class="t">' + esc(paperTitle(pg.paper)) + '</span>' +
+      '<span class="pg">' + (i+1) + '</span></button>';
+  });
+  return h;
+}
+function enterBook(excerpt, startId){
+  buildBookPages(excerpt);
+  showView("book");
+  if(startId){
+    const i = bookPageIndexOfId(startId);
+    if(i !== -1){ bookGo(i); return; }
+  }
+  renderBook();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- view switching ---------- */
+function showView(view){
+  state.view = view;
+  document.getElementById("list-view").style.display = view === "list" ? "" : "none";
+  document.getElementById("detail-view").style.display = view === "detail" ? "" : "none";
+  document.getElementById("book-view").style.display = view === "book" ? "" : "none";
+  document.getElementById("fab").style.display = view === "list" ? "" : "none";
+  document.getElementById("vt-list").classList.toggle("sel", view !== "book");
+  document.getElementById("vt-book").classList.toggle("sel", view === "book");
+  if(view !== "list") document.getElementById("panel").classList.remove("open");
+}
+
+/* ---------- filter panel ---------- */
+function renderPanel(){
+  const fc = document.getElementById("field-chips");
+  fc.innerHTML = FIELDS.map(f =>
+    '<button type="button" class="chip' + (state.field === f ? " sel" : "") +
+    '" data-field="' + esc(f) + '">' + esc(f) + '</button>').join("");
+  const tc = document.getElementById("tag-chips");
+  const tags = allTags();
+  const shown = tagListOpen ? tags
+    : tags.filter((x, i) => i < 24 || state.tags.includes(x.tag));
+  tc.innerHTML = shown.map(({tag, count}) =>
+    '<button type="button" class="chip' + (state.tags.includes(tag) ? " sel" : "") +
+    '" data-tagchip="' + esc(tag) + '">#' + esc(tag) + '（' + count + '）</button>').join("") +
+    '<button type="button" class="chip" id="tag-toggle">' +
+    (tagListOpen ? "✕ タグ一覧を閉じる" : "タグ一覧（全" + tags.length + "件）を開く") + '</button>';
+  document.getElementById("tag-toggle").onclick = () => { tagListOpen = !tagListOpen; renderPanel(); };
+  document.getElementById("mode-and").classList.toggle("sel", state.searchMode === "and");
+  document.getElementById("mode-or").classList.toggle("sel", state.searchMode === "or");
+  document.getElementById("sort-sel").value = state.sort;
+}
+function refresh(){ renderPanel(); renderList(); }
+
+/* ---------- diagnostics / menu ---------- */
+function diagText(){
+  const byField = {};
+  papers.forEach(p => byField[p.field] = (byField[p.field]||0) + 1);
+  const withFig = papers.filter(p => p.figure).length;
+  const noAbstract = papers.filter(p => !(p.abstract_ja||"").trim()).length;
+  const dates = papers.map(p => p.report_date).sort();
+  let lsOk = "不明";
+  try{ localStorage.setItem("__pn_test", "1"); localStorage.removeItem("__pn_test"); lsOk = "OK"; }
+  catch(e){ lsOk = "使えません（" + e + "）"; }
+  return [
+    "論文知見ノート 診断情報",
+    "全件数: " + papers.length,
+    "分野別: " + CHAPTER_ORDER.map(f => f + " " + (byField[f]||0)).join(" / "),
+    "図解あり: " + withFig + " 件",
+    "抄録要約なし: " + noAbstract + " 件",
+    "報告日の範囲: " + (dates[0]||"-") + " 〜 " + (dates[dates.length-1]||"-"),
+    "タグ総数: " + allTags().length,
+    "ピン留め: " + pins.length + " 件 / しおり: " + bookmarks.length +
+      " 件 / 最近見た: " + recent.length + " 件",
+    "localStorage自己テスト: " + lsOk,
+    "location.href: " + location.href,
+    "UserAgent: " + navigator.userAgent
+  ].join("\n");
+}
+
+/* ---------- media viewer ---------- */
+let mvScale = 1;
+function openMedia(src){
+  mvScale = 1;
+  document.getElementById("mv-content").innerHTML =
+    '<img src="' + esc(src) + '" alt="図解の拡大表示">';
+  document.getElementById("media-viewer").classList.add("open");
+}
+function setMvScale(d){
+  mvScale = Math.max(0.5, Math.min(4, mvScale + d));
+  const img = document.querySelector("#mv-content img");
+  if(img) img.style.transform = "scale(" + mvScale + ")";
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const pinBtn = e.target.closest("[data-pin]");
+  if(pinBtn){
+    e.stopPropagation();
+    const added = toggleIn(pins, pinBtn.dataset.pin);
+    lsSet(LS.pins, pins);
+    showToast(added ? "📌 ピン留めしました" : "ピン留めを外しました");
+    if(state.view === "list") renderList();
+    else if(state.view === "detail") openDetail(state.detailId, false);
+    else renderBook();
+    return;
+  }
+  const bmBtn = e.target.closest("[data-bookmark]");
+  if(bmBtn){
+    e.stopPropagation();
+    const added = toggleIn(bookmarks, bmBtn.dataset.bookmark);
+    lsSet(LS.bookmarks, bookmarks);
+    showToast(added ? "🔖 しおりを挟みました" : "しおりを外しました");
+    if(state.view === "list") renderList();
+    else if(state.view === "detail") openDetail(state.detailId, false);
+    else renderBook();
+    return;
+  }
+  const tagBtn = e.target.closest("[data-tag]");
+  if(tagBtn){
+    e.stopPropagation();
+    const t = tagBtn.dataset.tag;
+    if(!state.tags.includes(t)) state.tags.push(t);
+    showView("list");
+    refresh();
+    window.scrollTo(0, 0);
+    return;
+  }
+  const clearBtn = e.target.closest("[data-clear]");
+  if(clearBtn){
+    const c = clearBtn.dataset.clear;
+    if(c === "keyword"){ state.keyword = ""; document.getElementById("search").value = ""; }
+    else if(c === "field") state.field = "すべて";
+    else if(c.startsWith("tag:")) state.tags = state.tags.filter(t => t !== c.slice(4));
+    refresh();
+    return;
+  }
+  const zoomImg = e.target.closest("[data-zoom]");
+  if(zoomImg){ openMedia(zoomImg.dataset.zoom); return; }
+  const bookGoBtn = e.target.closest("[data-book-go]");
+  if(bookGoBtn){ bookGo(parseInt(bookGoBtn.dataset.bookGo, 10)); return; }
+  const openBtn = e.target.closest("[data-open]");
+  if(openBtn){ openDetail(openBtn.dataset.open); return; }
+});
+
+document.getElementById("fab").onclick = () => {
+  renderPanel();
+  document.getElementById("panel").classList.toggle("open");
+};
+document.getElementById("search").addEventListener("input", e => {
+  state.keyword = e.target.value;
+  renderList();
+});
+document.getElementById("mode-and").onclick = () => { state.searchMode = "and"; refresh(); };
+document.getElementById("mode-or").onclick = () => { state.searchMode = "or"; refresh(); };
+document.getElementById("field-chips").addEventListener("click", e => {
+  const b = e.target.closest("[data-field]");
+  if(!b) return;
+  state.field = b.dataset.field;
+  refresh();
+});
+document.getElementById("tag-chips").addEventListener("click", e => {
+  const b = e.target.closest("[data-tagchip]");
+  if(!b) return;
+  const t = b.dataset.tagchip;
+  state.tags = state.tags.includes(t) ? state.tags.filter(x => x !== t) : state.tags.concat(t);
+  refresh();
+});
+document.getElementById("sort-sel").addEventListener("change", e => {
+  state.sort = e.target.value;
+  renderList();
+});
+document.getElementById("clear").onclick = () => {
+  state.field = "すべて"; state.keyword = ""; state.tags = [];
+  document.getElementById("search").value = "";
+  refresh();
+};
+document.getElementById("excerpt-btn").onclick = () => {
+  document.getElementById("panel").classList.remove("open");
+  enterBook(true);
+};
+
+document.getElementById("vt-list").onclick = () => { showView("list"); renderList(); };
+document.getElementById("vt-book").onclick = () => enterBook(false);
+document.getElementById("book-tool-list").onclick = () => { showView("list"); renderList(); };
+document.getElementById("book-tool-cover").onclick = () => bookGo(-1);
+document.getElementById("book-tool-toc").onclick = () => {
+  bookSpecial = { title: "目次", html: bookTocHtml() };
+  state.book.index = -2;
+  renderBook(); window.scrollTo(0, 0);
+};
+document.getElementById("book-tool-bookmarks").onclick = () => {
+  const bm = bookmarks.map(id => byId[id]).filter(Boolean);
+  let html;
+  if(!bm.length){
+    html = '<p class="none">まだしおりがありません。論文ページの「🔖 しおり」で挟めます。</p>';
+  }else{
+    html = bm.map(p => {
+      const i = bookPageIndexOfId(p.id);
+      return '<button type="button" class="book-toc-row" ' +
+        (i === -1 ? 'data-open="' + esc(p.id) + '"' : 'data-book-go="' + i + '"') + '>' +
+        '<span class="t">' + esc(paperTitle(p)) + '</span>' +
+        '<span class="pg">' + (i === -1 ? "" : i + 1) + '</span></button>';
+    }).join("");
+  }
+  bookSpecial = { title: "しおり（" + bm.length + "件）", html };
+  state.book.index = -2;
+  renderBook(); window.scrollTo(0, 0);
+};
+document.getElementById("book-tool-search").onclick = () => {
+  const q = prompt("本の中を検索（タイトル・抄録・知見・タグ）");
+  if(q === null || !q.trim()) return;
+  const keywords = parseSearchQuery(q);
+  const hits = state.book.pages
+    .map((pg, i) => ({ pg, i, m: matchSearch(pg.paper, keywords) }))
+    .filter(x => x.m.match);
+  let html;
+  if(!hits.length){
+    html = '<p class="none">「' + esc(q) + '」に当たる論文がありません</p>';
+  }else{
+    html = hits.map(x =>
+      '<button type="button" class="book-toc-row" data-book-go="' + x.i + '">' +
+      '<span class="t">' + highlight(paperTitle(x.pg.paper), keywords) +
+      (x.m.exact ? "" : "（ゆれあり）") + '</span>' +
+      '<span class="pg">' + (x.i + 1) + '</span></button>').join("");
+  }
+  bookSpecial = { title: "「" + q + "」の検索結果（" + hits.length + "件）", html };
+  state.book.index = -2;
+  renderBook(); window.scrollTo(0, 0);
+};
+document.getElementById("book-prev").onclick = () => bookGo(state.book.index - 1);
+document.getElementById("book-next").onclick = () => bookGo(state.book.index + 1);
+document.getElementById("book-page-jump").onclick = () => {
+  const v = parseInt(document.getElementById("book-page-input").value, 10);
+  if(!isNaN(v)) bookGo(v - 1);
+};
+
+const menuOverlay = document.getElementById("menu-overlay");
+const diagOverlay = document.getElementById("diag-overlay");
+document.getElementById("menu-btn").onclick = () => menuOverlay.classList.add("open");
+document.getElementById("menu-close").onclick = () => menuOverlay.classList.remove("open");
+menuOverlay.addEventListener("click", e => { if(e.target === menuOverlay) menuOverlay.classList.remove("open"); });
+document.getElementById("menu-diag").onclick = () => {
+  menuOverlay.classList.remove("open");
+  document.getElementById("diag-text").textContent = diagText();
+  diagOverlay.classList.add("open");
+};
+document.getElementById("diag-close").onclick = () => diagOverlay.classList.remove("open");
+diagOverlay.addEventListener("click", e => { if(e.target === diagOverlay) diagOverlay.classList.remove("open"); });
+document.getElementById("diag-copy").onclick = async () => {
+  try{
+    await navigator.clipboard.writeText(document.getElementById("diag-text").textContent);
+    showToast("診断情報をコピーしました");
+  }catch(e){ showToast("コピーできませんでした"); }
+};
+document.getElementById("menu-theme").onclick = () => {
+  const cur = lsGet(LS.theme, "auto");
+  const next = cur === "auto" ? "light" : cur === "light" ? "dark" : "auto";
+  lsSet(LS.theme, next);
+  applyTheme();
+  showToast("テーマ：" + (next === "auto" ? "自動" : next === "light" ? "ライト" : "ダーク"));
+};
+document.getElementById("menu-export").onclick = () => {
+  const blob = new Blob([JSON.stringify(papers, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "papers.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  menuOverlay.classList.remove("open");
+};
+document.getElementById("mv-close").onclick = () =>
+  document.getElementById("media-viewer").classList.remove("open");
+document.getElementById("mv-zoom-in").onclick = () => setMvScale(0.5);
+document.getElementById("mv-zoom-out").onclick = () => setMvScale(-0.5);
+
+window.addEventListener("popstate", () => {
+  const m = location.hash.match(/^#p=(.+)$/);
+  if(m && byId[decodeURIComponent(m[1])]) openDetail(decodeURIComponent(m[1]), false);
+  else if(state.view === "detail"){ showView("list"); renderList(); }
+});
+
+/* ---------- boot ---------- */
 fetch("papers.json")
-  .then(r=>r.json())
-  .then(data=>{
-    papers = data.slice().sort((a,b)=> b.report_date.localeCompare(a.report_date));
-    render();
+  .then(r => r.json())
+  .then(data => {
+    papers = data;
+    byId = {};
+    papers.forEach(p => byId[p.id] = p);
+    refresh();
+    const m = location.hash.match(/^#p=(.+)$/);
+    if(m && byId[decodeURIComponent(m[1])]) openDetail(decodeURIComponent(m[1]), false);
   })
-  .catch(()=>{ document.getElementById("list").innerHTML = '<p class="none">データの読み込みに失敗しました</p>'; });
+  .catch(() => {
+    document.getElementById("list").innerHTML =
+      '<p class="none">データの読み込みに失敗しました</p>';
+  });
 </script>
 </body>
 </html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="非監視型・多領域の傷害予防介入は効くか">
+<rect width="640" height="180" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">参加制限を伴う傷害のハザード比</text>
+<text x="24" y="83" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">介入群 vs 対照群</text>
+<line x1="294.6" y1="78" x2="495.1" y2="78" stroke="#6d4a7a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="360.9" cy="78" r="7" fill="#6d4a7a"/>
+<text x="534" y="83" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">HR 1.58（95%CI 0.78〜3.20、p=0.21）</text>
+<line x1="230.0" y1="52" x2="230.0" y2="92" stroke="#6f6a5e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="230.0" y="112" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">0</text>
+<text x="230" y="112" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">0</text>
+<text x="520" y="112" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">3.5</text>
+<text x="24" y="134" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">割り付け643名、主要解析243名と脱落が大きい</text>
+<text x="24" y="156" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">群間差なし</text>
+</svg>

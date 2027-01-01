@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="VR下での肩関節位置覚：男子野球・女子ソフトボール選手と健常対照群に群間差なし">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">VR下の肩関節位置覚（計122名）</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="118.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">0.9</text>
+<text x="118.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">視覚-固有感覚依存度スコア平均（範囲0〜1、視覚優位）</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="320.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">P&lt;.001</text>
+<text x="320.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">視覚をずらすと再現誤差が悪化</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#b9b2a2"/>
+<text x="522.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">群間差なし</text>
+<text x="522.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">野球・ソフトボール選手 vs 健常対照者</text>
+<text x="24" y="162" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">視覚が使える状況での結果。固有感覚優位・競技特異的課題での検討が今後の課題。</text>
+</svg>

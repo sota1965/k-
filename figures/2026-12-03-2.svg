@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="体幹回旋の開始が早いプロ投手は球速同等でも肩肘牽引力が大きい">
+<rect width="640" height="224" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">早期回旋群−遅延群の牽引力の差</text>
+<text x="24" y="64" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">肘牽引力</text>
+<rect x="165" y="76" width="245.5" height="19" rx="4" fill="#b3541e"/>
+<text x="418.54166666666674" y="91" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">8.3%BW</text>
+<text x="155" y="91" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">平均差</text>
+<text x="24" y="123" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">肩牽引力</text>
+<rect x="165" y="135" width="289.9" height="19" rx="4" fill="#b3541e"/>
+<text x="462.9166666666667" y="150" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">9.8%BW</text>
+<text x="155" y="150" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">平均差</text>
+<text x="24" y="178" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">球速の平均差は+0.5m/sで有意差なし（p=0.070）</text>
+<text x="24" y="200" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">早期群33名とマッチした遅延群132名の比較</text>
+</svg>

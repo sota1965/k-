@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="思春期アスリートの上肢機能テスト基準値">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">思春期アスリート156名の上肢筋力基準値</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#6d4a7a"/>
+<text x="118.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">p=0.002</text>
+<text x="118.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">利き手の肩内旋筋力＞非利き手</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#6d4a7a"/>
+<text x="320.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">p&lt;0.001</text>
+<text x="320.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">ASH Iポジション（外転180°）で利き手が優位</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#6d4a7a"/>
+<text x="522.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">p&lt;0.001</text>
+<text x="522.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">ASH Yポジション（外転135°）で利き手が優位</text>
+<text x="24" y="162" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">平均年齢16.5±1.2歳、78.2%が男性。基準値は15パーセンタイル閾値で提示。</text>
+</svg>
