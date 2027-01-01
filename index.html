@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>論文知見ノート</title>
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#fffdf8; --text:#26241f; --muted:#7a756a;
+    --border:#e3ded2; --accent:#2e6f5e; --accent-soft:#e2efe9;
+    --baseball:#b3541e; --acu:#2e6f5e; --sc:#31517d; --sports:#6d4a7a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#171713; --card:#22221d; --text:#ece9e0; --muted:#a39d8f;
+      --border:#3a382f; --accent:#5cbfa3; --accent-soft:#22392f; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+    line-height:1.65;padding:20px 14px 110px}
+  .wrap{max-width:680px;margin:0 auto}
+  h1{font-size:1.5rem;margin:8px 0 4px}
+  .sub{color:var(--muted);font-size:.85rem;margin:0 0 6px}
+  .count{color:var(--muted);font-size:.85rem;margin:14px 0 10px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:16px 18px;margin:0 0 14px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem;color:var(--muted);margin-bottom:8px}
+  .badge{font-weight:700;color:#fff;border-radius:999px;padding:1px 10px;font-size:.75rem}
+  .b-野球{background:var(--baseball)} .b-鍼灸{background:var(--acu)}
+  .b-SC{background:var(--sc)} .b-スポーツ医学{background:var(--sports)}
+  .empty-badge{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+  .title-ja{font-size:1.05rem;font-weight:700;margin:0 0 2px}
+  .title-en{font-size:.85rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
+  .journal{font-size:.82rem;color:var(--muted);margin:0 0 10px}
+  .sec{margin:10px 0 0}
+  .sec h3{font-size:.8rem;color:var(--accent);margin:0 0 3px;letter-spacing:.05em}
+  .sec p{margin:0;font-size:.92rem;white-space:pre-wrap}
+  .link{display:inline-block;margin-top:12px;font-size:.85rem;color:var(--accent);
+    text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:3px 14px}
+  .fab{position:fixed;right:18px;bottom:22px;z-index:20;background:var(--accent);color:#fff;
+    border:none;border-radius:999px;padding:14px 22px;font-size:.95rem;font-weight:700;
+    box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+  .fab .on{display:none}
+  .fab.active .on{display:inline}
+  .panel{position:fixed;right:14px;bottom:84px;z-index:20;width:min(340px,calc(100vw - 28px));
+    background:var(--card);border:1px solid var(--border);border-radius:16px;
+    box-shadow:0 10px 32px rgba(0,0,0,.28);padding:16px;display:none}
+  .panel.open{display:block}
+  .panel h2{font-size:.9rem;margin:0 0 10px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .chip{border:1px solid var(--border);background:transparent;color:var(--text);
+    border-radius:999px;padding:6px 14px;font-size:.88rem;cursor:pointer}
+  .chip.sel{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+  .search{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;
+    background:var(--bg);color:var(--text);font-size:.95rem}
+  .clear{margin-top:12px;width:100%;padding:9px;border:1px solid var(--border);
+    background:transparent;color:var(--muted);border-radius:10px;cursor:pointer;font-size:.88rem}
+  .none{color:var(--muted);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>論文知見ノート</h1>
+  <p class="sub">週次新着論文チェックで報告した論文の知見を蓄積しています。いずれも抄録ベースの読み取りです。</p>
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+</div>
+
+<button class="fab" id="fab">絞り込み<span class="on"> ●</span></button>
+<div class="panel" id="panel">
+  <h2>分野</h2>
+  <div class="chips" id="chips"></div>
+  <h2>キーワード検索</h2>
+  <input class="search" id="search" type="search" placeholder="タイトル・概要・知見から検索">
+  <button class="clear" id="clear">絞り込みをリセット</button>
+</div>
+
+<script>
+const FIELDS = ["すべて","野球","鍼灸・あん摩","S&C","スポーツ医学"];
+let papers = [], field = "すべて", keyword = "";
+
+function badgeClass(f){
+  if(f==="野球") return "b-野球";
+  if(f==="鍼灸・あん摩") return "b-鍼灸";
+  if(f==="S&C") return "b-SC";
+  return "b-スポーツ医学";
+}
+function esc(s){return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function render(){
+  const kw = keyword.trim().toLowerCase();
+  const shown = papers.filter(p=>{
+    if(field!=="すべて" && p.field!==field) return false;
+    if(!kw) return true;
+    const hay = [p.title_en,p.title_ja,p.journal,p.summary,p.findings,p.limitations,p.field_note].join(" ").toLowerCase();
+    return hay.includes(kw);
+  });
+  document.getElementById("count").textContent =
+    shown.length + " 件" + (shown.length!==papers.length ? "（全 " + papers.length + " 件中）" : "");
+  document.getElementById("fab").classList.toggle("active", field!=="すべて" || !!kw);
+  const list = document.getElementById("list");
+  if(!shown.length){ list.innerHTML = '<p class="none">該当する論文がありません</p>'; return; }
+  list.innerHTML = shown.map(p=>{
+    const hasDetail = (p.summary||"").trim() || (p.findings||"").trim();
+    let h = '<article class="card">';
+    h += '<div class="meta"><span class="badge '+badgeClass(p.field)+'">'+esc(p.field)+'</span>';
+    h += '<span>'+esc(p.report_date)+' 報告</span>';
+    if(!hasDetail) h += '<span class="badge empty-badge">要点未記入</span>';
+    h += '</div>';
+    if(p.title_ja) h += '<p class="title-ja">'+esc(p.title_ja)+'</p>';
+    h += '<p class="title-en">'+esc(p.title_en)+'</p>';
+    if(p.journal) h += '<p class="journal">'+esc(p.journal)+'</p>';
+    if(p.summary) h += '<div class="sec"><h3>概要</h3><p>'+esc(p.summary)+'</p></div>';
+    if(p.findings) h += '<div class="sec"><h3>知見</h3><p>'+esc(p.findings)+'</p></div>';
+    if(p.limitations) h += '<div class="sec"><h3>限界・注意点</h3><p>'+esc(p.limitations)+'</p></div>';
+    if(p.field_note) h += '<div class="sec"><h3>現場への読み替え</h3><p>'+esc(p.field_note)+'</p></div>';
+    if(p.url) h += '<a class="link" href="'+esc(p.url)+'" target="_blank" rel="noopener">論文リンク</a>';
+    h += '</article>';
+    return h;
+  }).join("");
+}
+
+const chips = document.getElementById("chips");
+FIELDS.forEach(f=>{
+  const b = document.createElement("button");
+  b.className = "chip" + (f===field ? " sel" : "");
+  b.textContent = f;
+  b.onclick = ()=>{
+    field = f;
+    chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("sel", c.textContent===f));
+    render();
+  };
+  chips.appendChild(b);
+});
+document.getElementById("search").addEventListener("input", e=>{ keyword = e.target.value; render(); });
+document.getElementById("clear").onclick = ()=>{
+  field = "すべて"; keyword = "";
+  document.getElementById("search").value = "";
+  chips.querySelectorAll(".chip").forEach(c=>c.classList.toggle("sel", c.textContent==="すべて"));
+  render();
+};
+document.getElementById("fab").onclick = ()=> document.getElementById("panel").classList.toggle("open");
+
+fetch("papers.json")
+  .then(r=>r.json())
+  .then(data=>{
+    papers = data.slice().sort((a,b)=> b.report_date.localeCompare(a.report_date));
+    render();
+  })
+  .catch(()=>{ document.getElementById("list").innerHTML = '<p class="none">データの読み込みに失敗しました</p>'; });
+</script>
+</body>
+</html>
