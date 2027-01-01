@@ -59,6 +59,8 @@
   .b-野球{background:var(--baseball)} .b-鍼灸{background:var(--acu)}
   .b-SC{background:var(--sc)} .b-スポーツ医学{background:var(--sports)}
   .fig-badge{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  .source-badge{background:transparent;border:1px solid var(--border);color:var(--muted)}
+  .source-badge.full{border-color:var(--accent);color:var(--accent)}
   .title-ja{font-size:1.03rem;font-weight:700;margin:0 0 2px}
   .title-en{font-size:.83rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
   .journal{font-size:.82rem;color:var(--muted);margin:0 0 8px}
@@ -156,7 +158,7 @@
 
   <!-- 一覧 -->
   <main id="list-view">
-    <p class="sub">週次新着論文チェックで報告した論文の知見を蓄積しています。いずれも抄録ベースの読み取りです。カードを開くと詳しく読めます。</p>
+    <p class="sub">週次新着論文チェックで報告した論文の知見を蓄積しています。全文が読めた論文は全文ベース、読めなかった論文は抄録ベースで、各カードに表示しています。カードを開くと詳しく読めます。</p>
     <div id="shortcuts"></div>
     <div class="crumbs" id="crumbs"></div>
     <p class="count" id="count"></p>
@@ -393,7 +395,8 @@ function parseSearchQuery(q){
 function haystack(p){
   return normalizeSearchText([
     p.title_en, p.title_ja, p.journal, p.field, (p.tags||[]).join(" "),
-    p.abstract_ja, p.summary, p.findings, p.limitations, p.field_note
+    p.abstract_ja, p.summary, p.methods, p.findings, p.limitations, p.field_note,
+    p.source_basis === "full_text" ? "全文ベース" : "抄録ベース"
   ].join(" "));
 }
 /* returns {match:bool, exact:bool} ; exact=false means matched only via synonyms */
@@ -426,7 +429,7 @@ function highlight(text, keywords){
   return out;
 }
 function snippet(p, keywords){
-  const src = [p.abstract_ja, p.findings, p.summary].filter(Boolean).join(" ");
+  const src = [p.abstract_ja, p.findings, p.methods, p.summary].filter(Boolean).join(" ");
   const norm = normalizeSearchText(src);
   let pos = -1;
   for(const kw of keywords){
@@ -471,11 +474,17 @@ function allTags(){
 }
 
 /* ---------- list view ---------- */
+function sourceBadgeHtml(p){
+  if(p.source_basis === "full_text") return '<span class="badge source-badge full">全文ベース</span>';
+  if(p.source_basis === "abstract") return '<span class="badge source-badge">抄録ベース</span>';
+  return "";
+}
 function cardHtml(p, keywords){
   let h = '<article class="card" data-open="' + esc(p.id) + '">';
   h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
   h += '<span>' + esc(p.report_date) + ' 報告</span>';
   if(p.figure) h += '<span class="badge fig-badge">📊 図解あり</span>';
+  h += sourceBadgeHtml(p);
   if(pins.includes(p.id)) h += '<span>📌</span>';
   if(bookmarks.includes(p.id)) h += '<span>🔖</span>';
   h += '</div>';
@@ -558,7 +567,7 @@ function detailHtml(p, opts){
   opts = opts || {};
   let h = "";
   h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
-  h += '<span>' + esc(p.report_date) + ' 報告</span></div>';
+  h += '<span>' + esc(p.report_date) + ' 報告</span>' + sourceBadgeHtml(p) + '</div>';
   if(p.title_ja) h += '<p class="detail-title">' + esc(p.title_ja) + '</p>';
   h += '<p class="title-en">' + esc(p.title_en) + '</p>';
   if(p.journal) h += '<p class="journal">' + esc(p.journal) + '</p>';
@@ -574,6 +583,7 @@ function detailHtml(p, opts){
   const secs = [
     ["抄録要約", p.abstract_ja],
     ["概要", p.summary],
+    ["方法・対象", p.methods],
     ["知見", p.findings],
     ["限界・注意点", p.limitations],
     ["現場への読み替え", p.field_note]
@@ -583,6 +593,7 @@ function detailHtml(p, opts){
       h += '<div class="sec"><h3>' + label + '</h3><p>' + esc(body) + '</p></div>';
   });
   if(p.url) h += '<a class="link" href="' + esc(p.url) + '" target="_blank" rel="noopener">論文リンク</a>';
+  if(p.source_url && p.source_url !== p.url) h += ' <a class="link" href="' + esc(p.source_url) + '" target="_blank" rel="noopener">確認した原典</a>';
   h += '<div class="detail-actions">';
   h += '<button type="button" class="mini-btn' + (pins.includes(p.id) ? " on" : "") +
        '" data-pin="' + esc(p.id) + '">📌 ピン留め</button>';
@@ -680,6 +691,8 @@ function diagText(){
   papers.forEach(p => byField[p.field] = (byField[p.field]||0) + 1);
   const withFig = papers.filter(p => p.figure).length;
   const noAbstract = papers.filter(p => !(p.abstract_ja||"").trim()).length;
+  const fullText = papers.filter(p => p.source_basis === "full_text").length;
+  const abstractOnly = papers.filter(p => p.source_basis === "abstract").length;
   const dates = papers.map(p => p.report_date).sort();
   let lsOk = "不明";
   try{ localStorage.setItem("__pn_test", "1"); localStorage.removeItem("__pn_test"); lsOk = "OK"; }
@@ -689,6 +702,7 @@ function diagText(){
     "全件数: " + papers.length,
     "分野別: " + FIELDS.slice(1).map(f => f + " " + (byField[f]||0)).join(" / "),
     "図解あり: " + withFig + " 件",
+    "本文の根拠: 全文ベース " + fullText + " 件 / 抄録ベース " + abstractOnly + " 件",
     "抄録要約なし: " + noAbstract + " 件",
     "報告日の範囲: " + (dates[0]||"-") + " 〜 " + (dates[dates.length-1]||"-"),
     "タグ総数: " + allTags().length,
