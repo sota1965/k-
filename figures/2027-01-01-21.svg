@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="高速群は体幹と下肢伸展筋群が厚い（7名対9名）">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">高速群は体幹と下肢伸展筋群が厚い（7名対9名）</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="118" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">骨格筋量</text>
+<text x="118" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">37.4kg 対 32.0kg</text>
+<text x="118" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">p&lt;0.01</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="320" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">脊柱起立筋（投球側）</text>
+<text x="320" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">33.5mm 対 25.6mm</text>
+<text x="320" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">p&lt;0.001</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#31517d"/>
+<text x="522" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">内腹斜筋（非投球側）</text>
+<text x="522" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">20.0mm 対 14.9mm</text>
+<text x="522" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">p&lt;0.01</text>
+<text x="24" y="164" font-size="13.5" fill="#6f6a5e">高速群141.3km/h、低速群125.0km/h。体重差も大きい</text>
+</svg>

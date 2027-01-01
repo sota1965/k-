@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="インパクト直前のヘッド速度への寄与（17名）">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">インパクト直前のヘッド速度への寄与（17名）</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="118" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">手関節</text>
+<text x="118" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">27.3m/s</text>
+<text x="118" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">全体の78%</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="320" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">下胴関節・骨盤回転</text>
+<text x="320" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">各4.6m/s</text>
+<text x="320" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">上胴関節1.7m/s</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#b9b2a2"/>
+<text x="522" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">肩関節</text>
+<text x="522" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">-3.2m/s</text>
+<text x="522" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">唯一の負の値</text>
+<text x="24" y="164" font-size="13.5" fill="#6f6a5e">算出値35.2m/s。モデル上の寄与で手首単独の発揮ではない</text>
+</svg>

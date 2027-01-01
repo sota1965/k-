@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 438" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="上半身の役割分担（左打者6名のティー打撃）">
+<rect width="640" height="438" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">上半身の役割分担（左打者6名のティー打撃）</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold">ノブ側上肢</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e">正の仕事が大きく、ヘッドスピード獲得を担う</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#b9b2a2"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#b3541e"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold">バレル側上肢</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e">負の仕事が大きく、エネルギー吸収とバット制御</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#b9b2a2"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#31517d"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold">肩関節内外転軸</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e">トルク積が全算出値の中で最も大きい</text>
+<path d="M 320 285 l 7 10 l -14 0 z" fill="#b9b2a2"/>
+<rect x="24" y="310" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="310" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="336" font-size="15.5" fill="#2b2924" font-weight="bold">腰部関節（体幹）</text>
+<text x="48" y="357" font-size="13" fill="#6f6a5e">回旋の大きな正の仕事で上半身を角加速</text>
+<text x="24" y="392" font-size="13.5" fill="#6f6a5e">数値の多くは図示のみで、本文に平均値の表はない</text>
+</svg>

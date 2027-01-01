@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="最新の超音波活用術">
+<rect width="640" height="440" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">最新の超音波活用術</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold">技術革新</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e">SMI・エラストグラフィ・Smart Fusion</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#b3541e"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold">機器の多様性</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e">タブレット型・ポケット型・現場活用</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#31517d"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold">ガイド下手術</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e">靱帯修復・骨片摘出・wide awake</text>
+<path d="M 320 285 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="310" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="310" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="336" font-size="15.5" fill="#2b2924" font-weight="bold">数値の例</text>
+<text x="48" y="357" font-size="13" fill="#6f6a5e">SMIで血流確認 43.2％</text>
+<text x="24" y="402" font-size="13.5" fill="#6f6a5e">運動機能評価から手術まで環境に合わせて使う</text>
+</svg>

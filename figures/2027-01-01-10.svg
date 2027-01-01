@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="ボール高さとバット速度（女子ソフトボール13名）">
+<rect width="640" height="250" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">ボール高さとバット速度（女子ソフトボール13名）</text>
+<text x="80" y="79" font-size="13.5" fill="#2b2924" text-anchor="end">高め</text>
+<rect x="90" y="64" width="274" height="19" rx="4" fill="#b3541e"/>
+<text x="372" y="79" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">30.4 m/s</text>
+<text x="80" y="109" font-size="13.5" fill="#2b2924" text-anchor="end">中間</text>
+<rect x="90" y="94" width="282" height="19" rx="4" fill="#31517d"/>
+<text x="380" y="109" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">31.3 m/s</text>
+<text x="80" y="139" font-size="13.5" fill="#2b2924" text-anchor="end">低め</text>
+<rect x="90" y="124" width="286" height="19" rx="4" fill="#2e6f5e"/>
+<text x="384" y="139" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">31.8 m/s</text>
+<text x="24" y="152" font-size="13.5" fill="#6f6a5e">低め&gt;中間&gt;高め（p≦0.001）。軸脚伸展・外旋＋踏み込み脚内転・屈曲が回旋を駆動</text>
+<text x="24" y="172" font-size="14.5" fill="#2b2924" font-weight="bold">骨盤回旋トルク角力積への寄与（高さによらず）</text><rect x="24" y="184" width="270" height="30" rx="6" fill="#2e6f5e"/><text x="38" y="204" font-size="14" fill="#f4f1e8" font-weight="bold">軸脚トルク 40%超</text><rect x="306" y="184" width="230" height="30" rx="6" fill="#31517d"/><text x="320" y="204" font-size="14" fill="#f4f1e8" font-weight="bold">踏み込み脚トルク 30%超</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="飛距離と打球エネルギーの説明変数（13名・27試技）">
+<rect width="640" height="230" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="16.5" fill="#2b2924" font-weight="bold">飛距離と打球エネルギーの説明変数（13名・27試技）</text>
+<text x="24" y="80" font-size="13" fill="#2b2924">飛距離 R²（ヘッド速度＋角度）</text><rect x="270" y="64" width="193" height="18" rx="4" fill="#31517d"/><text x="471" y="80" font-size="13.5" fill="#2b2924" font-weight="bold">0.52</text><text x="24" y="117" font-size="13" fill="#2b2924">運動エネルギー R²（＋ローリング）</text><rect x="270" y="101" width="234" height="18" rx="4" fill="#b3541e"/><text x="512" y="117" font-size="13.5" fill="#2b2924" font-weight="bold">0.63</text><text x="24" y="152" font-size="13.5" fill="#2b2924">飛距離−打球速度 r=0.79／飛距離−打球角速度 r=-0.43</text><text x="24" y="180" font-size="13.5" fill="#6f6a5e">平均：飛距離90.2m、ヘッド速度33.8m/s、スイング角度0.20rad</text><text x="24" y="206" font-size="13.5" fill="#6f6a5e">ローリングは飛距離と無相関（r=-0.27）、エネルギー側に寄与</text>
+</svg>

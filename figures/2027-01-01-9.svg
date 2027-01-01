@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="バット速度との相関（大学選手20名・ティー打撃）">
+<rect width="640" height="320" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">バット速度との相関（大学選手20名・ティー打撃）</text>
+<text x="320" y="79" font-size="13.5" fill="#2b2924" text-anchor="end">前脚 合成床反力</text>
+<rect x="330" y="64" width="205" height="19" rx="4" fill="#2e6f5e"/>
+<text x="543" y="79" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">r=0.622</text>
+<text x="320" y="109" font-size="13.5" fill="#2b2924" text-anchor="end">前脚 鉛直床反力</text>
+<rect x="330" y="94" width="205" height="19" rx="4" fill="#2e6f5e"/>
+<text x="543" y="109" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">r=0.622</text>
+<text x="320" y="139" font-size="13.5" fill="#2b2924" text-anchor="end">前脚 後方床反力</text>
+<rect x="141" y="124" width="189" height="19" rx="4" fill="#b3541e"/>
+<text x="133" y="139" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="end">r=-0.574</text>
+<text x="320" y="169" font-size="13.5" fill="#2b2924" text-anchor="end">前脚 膝伸展モーメント</text>
+<rect x="330" y="154" width="131" height="19" rx="4" fill="#b9b2a2"/>
+<text x="469" y="169" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">r=0.398 n.s.</text>
+<text x="320" y="199" font-size="13.5" fill="#2b2924" text-anchor="end">骨盤回旋速度</text>
+<rect x="300" y="184" width="30" height="19" rx="4" fill="#b9b2a2"/>
+<text x="292" y="199" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="end">r=-0.090 n.s.</text>
+<text x="320" y="229" font-size="13.5" fill="#2b2924" text-anchor="end">体幹回旋速度</text>
+<rect x="306" y="214" width="24" height="19" rx="4" fill="#b9b2a2"/>
+<text x="298" y="229" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="end">r=-0.074 n.s.</text>
+<text x="320" y="259" font-size="13.5" fill="#2b2924" text-anchor="end">ヒップ・ショルダー分離</text>
+<rect x="330" y="244" width="11" height="19" rx="4" fill="#b9b2a2"/>
+<text x="349" y="259" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">r=0.034 n.s.</text>
+<text x="24" y="298" font-size="13.5" fill="#6f6a5e">前脚床反力だけが強く相関（p≦0.008）。回旋速度・分離角はほぼ無相関</text>
+</svg>

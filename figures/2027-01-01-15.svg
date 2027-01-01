@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="球速・体幹回旋速度の説明率（投手29名）">
+<rect width="640" height="230" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">球速・体幹回旋速度の説明率（投手29名）</text>
+<text x="290" y="79" font-size="13.5" fill="#2b2924" text-anchor="end">体幹回旋速度→球速</text>
+<rect x="300" y="64" width="175" height="19" rx="4" fill="#2e6f5e"/>
+<text x="483" y="79" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">25%</text>
+<text x="290" y="109" font-size="13.5" fill="#2b2924" text-anchor="end">分離角→体幹速度</text>
+<rect x="300" y="94" width="119" height="19" rx="4" fill="#31517d"/>
+<text x="427" y="109" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">17%</text>
+<text x="290" y="139" font-size="13.5" fill="#2b2924" text-anchor="end">骨盤回旋速度→体幹速度</text>
+<rect x="300" y="124" width="161" height="19" rx="4" fill="#31517d"/>
+<text x="469" y="139" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">23%</text>
+<text x="290" y="169" font-size="13.5" fill="#2b2924" text-anchor="end">分離＋骨盤＋タイミング→体幹</text>
+<rect x="300" y="154" width="385" height="19" rx="4" fill="#b3541e"/>
+<text x="693" y="169" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">55%</text>
+<text x="24" y="208" font-size="13.5" fill="#6f6a5e">体幹速度959°/sが球速の鍵。その体幹速度は分離・骨盤・タイミングで55%説明</text>
+</svg>

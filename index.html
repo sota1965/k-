@@ -61,6 +61,8 @@
   .fig-badge{background:transparent;color:var(--accent);border:1px solid var(--accent)}
   .source-badge{background:transparent;border:1px solid var(--border);color:var(--muted)}
   .source-badge.full{border-color:var(--accent);color:var(--accent)}
+  .stars{color:#c98a12;font-size:.85rem;letter-spacing:1px;white-space:nowrap}
+  .legend{font-size:.82rem;color:var(--muted);line-height:1.7;margin:4px 0 8px}
   .title-ja{font-size:1.03rem;font-weight:700;margin:0 0 2px}
   .title-en{font-size:.83rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
   .journal{font-size:.82rem;color:var(--muted);margin:0 0 8px}
@@ -180,6 +182,17 @@
   </div>
   <h2>分野</h2>
   <div class="chips" id="field-chips"></div>
+  <h2>研究様式（星の数）</h2>
+  <div class="chips" id="rank-chips"></div>
+  <p class="legend">★の意味（研究様式の序列）<br>
+  ★★★★★★★ メタ分析／システマティックレビュー<br>
+  ★★★★★★ RCT（ランダム化比較試験）<br>
+  ★★★★★ 前向きコホート・縦断研究<br>
+  ★★★★ 後ろ向きコホート・症例対照研究<br>
+  ★★★ 横断研究<br>
+  ★★ 記述・実験研究／症例報告<br>
+  ★ 総説・特集号・その他<br>
+  星が多いほど、因果関係に迫れる研究様式です。ただし星は様式の序列で、個々の論文の質そのものではありません。</p>
   <h2>タグで絞り込む</h2>
   <div class="chips" id="tag-chips"></div>
   <h2>並び替え</h2>
@@ -187,6 +200,7 @@
     <option value="new">報告日：新しい順</option>
     <option value="old">報告日：古い順</option>
     <option value="title">タイトル順</option>
+    <option value="rank">研究様式：星の多い順</option>
   </select>
   <button class="clear" id="clear" type="button">絞り込みをリセット</button>
 </div>
@@ -234,6 +248,7 @@ let state = {
   keyword: "",
   searchMode: "and",       // and | or
   tags: [],                // selected tag filters (AND)
+  ranks: [],               // selected design ranks (OR)
   sort: "new",
   detailId: null,
   listScroll: 0
@@ -396,7 +411,7 @@ function haystack(p){
   return normalizeSearchText([
     p.title_en, p.title_ja, p.journal, p.field, (p.tags||[]).join(" "),
     p.abstract_ja, p.summary, p.methods, p.findings, p.limitations, p.field_note,
-    p.source_basis === "full_text" ? "全文ベース" : "抄録ベース"
+    p.source_basis === "full_text" ? "全文ベース" : "抄録ベース", p.study_design || ""
   ].join(" "));
 }
 /* returns {match:bool, exact:bool} ; exact=false means matched only via synonyms */
@@ -444,9 +459,15 @@ function snippet(p, keywords){
 }
 
 /* ---------- filtering / sorting ---------- */
+function starsOf(p){ return p.design_rank ? "★".repeat(8 - p.design_rank) : ""; }
+function starsHtml(p){
+  if(!p.design_rank) return "";
+  return '<span class="stars" title="' + esc(p.study_design || "") + '">' + starsOf(p) + '</span>';
+}
 function sortedPapers(list){
   const arr = list.slice();
-  if(state.sort === "old") arr.sort((a,b) => a.report_date.localeCompare(b.report_date) || a.id.localeCompare(b.id));
+  if(state.sort === "rank") arr.sort((a,b) => (a.design_rank||99) - (b.design_rank||99) || b.report_date.localeCompare(a.report_date) || b.id.localeCompare(a.id));
+  else if(state.sort === "old") arr.sort((a,b) => a.report_date.localeCompare(b.report_date) || a.id.localeCompare(b.id));
   else if(state.sort === "title") arr.sort((a,b) => paperTitle(a).localeCompare(paperTitle(b), "ja"));
   else arr.sort((a,b) => b.report_date.localeCompare(a.report_date) || b.id.localeCompare(a.id));
   return arr;
@@ -457,6 +478,7 @@ function filteredPapers(){
   papers.forEach(p => {
     if(state.field !== "すべて" && p.field !== state.field) return;
     if(state.tags.length && !state.tags.every(t => (p.tags||[]).includes(t))) return;
+    if(state.ranks.length && !state.ranks.includes(p.design_rank)) return;
     const m = matchSearch(p, keywords);
     if(!m.match) return;
     (m.exact ? exact : fuzzy).push(p);
@@ -464,7 +486,7 @@ function filteredPapers(){
   return { exact: sortedPapers(exact), fuzzy: sortedPapers(fuzzy), keywords };
 }
 function filterActive(){
-  return state.field !== "すべて" || state.keyword.trim() !== "" || state.tags.length > 0;
+  return state.field !== "すべて" || state.keyword.trim() !== "" || state.tags.length > 0 || state.ranks.length > 0;
 }
 function allTags(){
   const counts = {};
@@ -483,6 +505,7 @@ function cardHtml(p, keywords){
   let h = '<article class="card" data-open="' + esc(p.id) + '">';
   h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
   h += '<span>' + esc(p.report_date) + ' 報告</span>';
+  h += starsHtml(p);
   if(p.figure) h += '<span class="badge fig-badge">📊 図解あり</span>';
   h += sourceBadgeHtml(p);
   if(pins.includes(p.id)) h += '<span>📌</span>';
@@ -540,6 +563,7 @@ function renderCrumbs(){
   if(state.keyword.trim()) chips.push({ label: "「" + state.keyword.trim() + "」の検索結果", clear: "keyword" });
   if(state.field !== "すべて") chips.push({ label: state.field, clear: "field" });
   state.tags.forEach(t => chips.push({ label: "#" + t, clear: "tag:" + t }));
+  state.ranks.forEach(r => chips.push({ label: "★".repeat(8 - r), clear: "rank:" + r }));
   wrap.innerHTML = chips.map(c =>
     '<span class="crumb">' + esc(c.label) +
     '<button type="button" data-clear="' + esc(c.clear) + '" aria-label="解除">✕</button></span>').join("");
@@ -567,7 +591,8 @@ function detailHtml(p, opts){
   opts = opts || {};
   let h = "";
   h += '<div class="meta"><span class="badge ' + badgeClass(p.field) + '">' + esc(p.field) + '</span>';
-  h += '<span>' + esc(p.report_date) + ' 報告</span>' + sourceBadgeHtml(p) + '</div>';
+  h += '<span>' + esc(p.report_date) + ' 報告</span>' + starsHtml(p) + sourceBadgeHtml(p) + '</div>';
+  if(p.study_design) h += '<p class="journal">研究様式：' + esc(p.study_design) + '（' + starsOf(p) + '）</p>';
   if(p.title_ja) h += '<p class="detail-title">' + esc(p.title_ja) + '</p>';
   h += '<p class="title-en">' + esc(p.title_en) + '</p>';
   if(p.journal) h += '<p class="journal">' + esc(p.journal) + '</p>';
@@ -670,6 +695,12 @@ function renderPanel(){
   fc.innerHTML = FIELDS.map(f =>
     '<button type="button" class="chip' + (state.field === f ? " sel" : "") +
     '" data-field="' + esc(f) + '">' + esc(f) + '</button>').join("");
+  const rc = document.getElementById("rank-chips");
+  rc.innerHTML = [1,2,3,4,5,6,7].map(r => {
+    const c = papers.filter(p => p.design_rank === r).length;
+    return '<button type="button" class="chip' + (state.ranks.includes(r) ? " sel" : "") +
+      '" data-rankchip="' + r + '">' + "★".repeat(8 - r) + '（' + c + '）</button>';
+  }).join("");
   const tc = document.getElementById("tag-chips");
   const tags = allTags();
   const shown = tagListOpen ? tags
@@ -706,6 +737,7 @@ function diagText(){
     "本文の根拠: 全文ベース " + fullText + " 件 / 抄録ベース " + abstractOnly + " 件",
     "抄録要約なし: " + noAbstract + " 件",
     "報告日の範囲: " + (dates[0]||"-") + " 〜 " + (dates[dates.length-1]||"-"),
+     "研究様式の星別: " + [1,2,3,4,5,6,7].map(r => "★".repeat(8-r) + " " + papers.filter(p=>p.design_rank===r).length).join(" / "),
     "タグ総数: " + allTags().length,
     "ピン留め: " + pins.length + " 件 / しおり: " + bookmarks.length +
       " 件 / 最近見た: " + recent.length + " 件",
@@ -767,6 +799,7 @@ document.addEventListener("click", e => {
     if(c === "keyword"){ state.keyword = ""; document.getElementById("search").value = ""; }
     else if(c === "field") state.field = "すべて";
     else if(c.startsWith("tag:")) state.tags = state.tags.filter(t => t !== c.slice(4));
+    else if(c.startsWith("rank:")) state.ranks = state.ranks.filter(r => r !== Number(c.slice(5)));
     refresh();
     return;
   }
@@ -799,12 +832,19 @@ document.getElementById("tag-chips").addEventListener("click", e => {
   state.tags = state.tags.includes(t) ? state.tags.filter(x => x !== t) : state.tags.concat(t);
   refresh();
 });
+document.getElementById("rank-chips").addEventListener("click", e => {
+  const b = e.target.closest("[data-rankchip]");
+  if(!b) return;
+  const r = Number(b.dataset.rankchip);
+  state.ranks = state.ranks.includes(r) ? state.ranks.filter(x => x !== r) : state.ranks.concat(r);
+  refresh();
+});
 document.getElementById("sort-sel").addEventListener("change", e => {
   state.sort = e.target.value;
   renderList();
 });
 document.getElementById("clear").onclick = () => {
-  state.field = "すべて"; state.keyword = ""; state.tags = [];
+  state.field = "すべて"; state.keyword = ""; state.tags = []; state.ranks = [];
   document.getElementById("search").value = "";
   refresh();
 };

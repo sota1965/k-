@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 312" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="投球の下肢エネルギーフロー">
+<rect width="640" height="312" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">投球の下肢エネルギーフロー</text>
+<text x="24" y="62" font-size="14.5" fill="#2b2924" font-weight="bold">踏み込み脚：エネルギーを遠位→近位へ伝達（接地前後）</text>
+<rect x="24" y="78" width="128" height="58" rx="10" fill="#2e6f5e"/>
+<text x="88.0" y="104" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">足関節</text>
+<text x="88.0" y="124" font-size="12" fill="#ffffff" text-anchor="middle">接地前</text>
+<line x1="152" y1="107" x2="176" y2="107" stroke="#6f6a5e" stroke-width="2.5"/>
+<polygon points="176,107 167,102 167,112" fill="#6f6a5e"/>
+<rect x="176" y="78" width="128" height="58" rx="10" fill="#2e6f5e"/>
+<text x="240.0" y="104" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">膝</text>
+<text x="240.0" y="124" font-size="12" fill="#ffffff" text-anchor="middle">接地前</text>
+<line x1="304" y1="107" x2="328" y2="107" stroke="#6f6a5e" stroke-width="2.5"/>
+<polygon points="328,107 319,102 319,112" fill="#6f6a5e"/>
+<rect x="328" y="78" width="128" height="58" rx="10" fill="#2e6f5e"/>
+<text x="392.0" y="104" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">股関節</text>
+<text x="392.0" y="124" font-size="12" fill="#ffffff" text-anchor="middle">接地前</text>
+<line x1="456" y1="107" x2="480" y2="107" stroke="#6f6a5e" stroke-width="2.5"/>
+<polygon points="480,107 471,102 471,112" fill="#6f6a5e"/>
+<rect x="480" y="78" width="128" height="58" rx="10" fill="#31517d"/>
+<text x="544.0" y="104" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">L5-S1</text>
+<text x="544.0" y="124" font-size="12" fill="#ffffff" text-anchor="middle">接地直後</text>
+<text x="24" y="176" font-size="14.5" fill="#2b2924" font-weight="bold">軸脚（駆動脚）：主に股関節でエネルギーを生成</text>
+<rect x="24" y="192" width="270" height="58" rx="10" fill="#b3541e"/>
+<text x="159.0" y="218" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">軸側股関節</text>
+<text x="159.0" y="238" font-size="12" fill="#ffffff" text-anchor="middle">接地に向けて生成→最大外旋まで</text>
+<line x1="294" y1="221" x2="318" y2="221" stroke="#6f6a5e" stroke-width="2.5"/>
+<polygon points="318,221 309,216 309,226" fill="#6f6a5e"/>
+<rect x="318" y="192" width="128" height="58" rx="10" fill="#6d4a7a"/>
+<text x="382.0" y="218" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">骨盤</text>
+<text x="382.0" y="238" font-size="12" fill="#ffffff" text-anchor="middle">両脚が合流</text>
+<line x1="446" y1="221" x2="470" y2="221" stroke="#6f6a5e" stroke-width="2.5"/>
+<polygon points="470,221 461,216 461,226" fill="#6f6a5e"/>
+<rect x="470" y="192" width="146" height="58" rx="10" fill="#31517d"/>
+<text x="543.0" y="218" font-size="15" fill="#ffffff" font-weight="bold" text-anchor="middle">体幹→腕</text>
+<text x="543.0" y="238" font-size="12" fill="#ffffff" text-anchor="middle">L5-S1から上へ</text>
+<text x="24" y="282" font-size="13.5" fill="#6f6a5e">高校投手20名解析・球速32.9±2.3m/s。生成ピークは膝より股関節で大きい（p&lt;0.001）</text>
+</svg>

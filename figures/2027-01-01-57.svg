@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="遠征先では、準備と迅速な判断が要る">
+<rect width="640" height="210" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">遠征先では、準備と迅速な判断が要る</text>
+<rect x="24" y="52" width="188" height="104" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="52" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="118" y="88" font-size="16" fill="#2b2924" font-weight="bold" text-anchor="middle">総論</text>
+<text x="118" y="114" font-size="13" fill="#6f6a5e" text-anchor="middle">感染症対策</text>
+<text x="118" y="136" font-size="13" fill="#6f6a5e" text-anchor="middle">予防接種</text>
+<text x="219" y="110" font-size="16" fill="#b9b2a2" text-anchor="middle">→</text>
+<rect x="226" y="52" width="188" height="104" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="52" width="188" height="7" rx="3" fill="#31517d"/>
+<text x="320" y="88" font-size="16" fill="#2b2924" font-weight="bold" text-anchor="middle">疾患別</text>
+<text x="320" y="114" font-size="13" fill="#6f6a5e" text-anchor="middle">胃腸炎・気道炎など</text>
+<text x="320" y="136" font-size="13" fill="#6f6a5e" text-anchor="middle">6テーマ</text>
+<text x="421" y="110" font-size="16" fill="#b9b2a2" text-anchor="middle">→</text>
+<rect x="428" y="52" width="188" height="104" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="52" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="522" y="88" font-size="16" fill="#2b2924" font-weight="bold" text-anchor="middle">症状別</text>
+<text x="522" y="114" font-size="13" fill="#6f6a5e" text-anchor="middle">発熱・咳・腹痛など</text>
+<text x="522" y="136" font-size="13" fill="#6f6a5e" text-anchor="middle">7テーマ</text>
+<text x="24" y="188" font-size="13" fill="#6f6a5e">疾患からも症状からも引ける構成。復帰の目安を現場で判断する</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 271" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="打撃の下肢の力学的仕事">
+<rect width="640" height="271" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">打撃の下肢の力学的仕事</text>
+<text x="24" y="62" font-size="14.5" fill="#2b2924" font-weight="bold">下肢関節トルクの正の仕事（J/kg）</text>
+<text x="254" y="89" font-size="13" fill="#6f6a5e" text-anchor="end">軸側股関節 屈曲/伸展</text>
+<rect x="264" y="74" width="253.5" height="19" rx="4" fill="#2e6f5e"/>
+<text x="525.5" y="89" font-size="14" fill="#2b2924" font-weight="bold">1.177</text>
+<text x="254" y="116" font-size="13" fill="#6f6a5e" text-anchor="end">踏み込み側股関節 屈曲/伸展</text>
+<rect x="264" y="101" width="133.1" height="19" rx="4" fill="#31517d"/>
+<text x="405.1" y="116" font-size="14" fill="#2b2924" font-weight="bold">0.618</text>
+<text x="254" y="143" font-size="13" fill="#6f6a5e" text-anchor="end">踏み込み膝 屈曲/伸展</text>
+<rect x="264" y="128" width="109.6" height="19" rx="4" fill="#6d4a7a"/>
+<text x="381.6" y="143" font-size="14" fill="#2b2924" font-weight="bold">0.509</text>
+<text x="254" y="170" font-size="13" fill="#6f6a5e" text-anchor="end">踏み込み側足関節 底屈</text>
+<rect x="264" y="155" width="64.8" height="19" rx="4" fill="#b9b2a2"/>
+<text x="336.8" y="170" font-size="14" fill="#2b2924" font-weight="bold">0.301</text>
+<text x="254" y="197" font-size="13" fill="#6f6a5e" text-anchor="end">踏み込み側股関節 内転/外転</text>
+<rect x="264" y="182" width="44.4" height="19" rx="4" fill="#b3541e"/>
+<text x="316.4" y="197" font-size="14" fill="#2b2924" font-weight="bold">0.206</text>
+<text x="24" y="233" font-size="13.5" fill="#6f6a5e">大学選手22名・ティー打撃。回旋モーメントは左右方向の地面反力が主役</text>
+</svg>

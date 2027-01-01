@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="軸脚で加速し、踏込脚で受け止める（投手30名）">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">軸脚で加速し、踏込脚で受け止める（投手30名）</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="118" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">軸脚の前方力積</text>
+<text x="118" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">r=0.633</text>
+<text x="118" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">球速と正の相関</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="320" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">踏込脚の後方力積</text>
+<text x="320" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">r=-0.401</text>
+<text x="320" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">球速と負の相関</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#31517d"/>
+<text x="522" y="88" font-size="15" fill="#2b2924" font-weight="bold" text-anchor="middle">リリース直前</text>
+<text x="522" y="112" font-size="13" fill="#6f6a5e" text-anchor="middle">膝伸展＋鉛直反力</text>
+<text x="522" y="132" font-size="13" fill="#6f6a5e" text-anchor="middle">体幹を支える</text>
+<text x="24" y="164" font-size="13.5" fill="#6f6a5e">球速127.1±6.4km/h。横断的な相関であり因果ではない</text>
+</svg>

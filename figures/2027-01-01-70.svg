@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="膝関節のスポーツ障害：2つの成り立ち">
+<rect width="640" height="460" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold">膝関節のスポーツ障害：2つの成り立ち</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold">総論</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e">解剖学的知識・予防とコンディショニングの要点</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#b3541e"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold">overuseが主因</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e">ジャンパー膝・Osgood-Schlatter病・膝周囲腱症</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#31517d"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold">軽微な受傷機転</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e">離断性骨軟骨炎・円板状半月板・膝蓋骨脱臼</text>
+<path d="M 320 285 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="310" width="592" height="58" rx="12" fill="#fffdf8" stroke="#b9b2a2"/>
+<rect x="24" y="310" width="8" height="58" rx="4" fill="#6d4a7a"/>
+<text x="48" y="336" font-size="15.5" fill="#2b2924" font-weight="bold">最新治療</text>
+<text x="48" y="357" font-size="13" fill="#6f6a5e">PRP・体外衝撃波・血管内治療（TAME）</text>
+<text x="24" y="402" font-size="13.5" fill="#6f6a5e">最新治療はエビデンス蓄積の段階と位置づけられる</text>
+<text x="24" y="424" font-size="13.5" fill="#6f6a5e">overuse疾患は病態と予防コンディショニングを対で扱う</text>
+</svg>

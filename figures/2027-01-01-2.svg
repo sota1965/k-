@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 268" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="打撃タイミング調整の場所">
+<rect width="640" height="268" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">打撃タイミング調整の場所</text>
+<text x="24" y="62" font-size="14.5" fill="#2b2924" font-weight="bold">着地→体重移動開始までの間隔（秒）</text>
+<text x="204" y="89" font-size="13" fill="#6f6a5e" text-anchor="end">速い球・予測可</text>
+<rect x="214" y="74" width="49.1" height="19" rx="4" fill="#2e6f5e"/>
+<text x="271.1" y="89" font-size="14" fill="#2b2924" font-weight="bold">0.067</text>
+<text x="204" y="116" font-size="13" fill="#6f6a5e" text-anchor="end">速い球・ランダム</text>
+<rect x="214" y="101" width="42.5" height="19" rx="4" fill="#2e6f5e"/>
+<text x="264.5" y="116" font-size="14" fill="#2b2924" font-weight="bold">0.058</text>
+<text x="204" y="143" font-size="13" fill="#6f6a5e" text-anchor="end">遅い球・予測可</text>
+<rect x="214" y="128" width="197.3" height="19" rx="4" fill="#b3541e"/>
+<text x="419.3" y="143" font-size="14" fill="#2b2924" font-weight="bold">0.269</text>
+<text x="204" y="170" font-size="13" fill="#6f6a5e" text-anchor="end">遅い球・ランダム</text>
+<rect x="214" y="155" width="294.8" height="19" rx="4" fill="#b3541e"/>
+<text x="516.8" y="170" font-size="14" fill="#2b2924" font-weight="bold">0.402</text>
+<text x="24" y="204" font-size="14.5" fill="#2b2924" font-weight="bold">体重移動開始→インパクトは全条件で約0.30秒（差なし）</text>
+<text x="24" y="230" font-size="13.5" fill="#6f6a5e">調整は着地後の「待ち」で起きる。大学選手6名、速い球32.2m/s・遅い球20.3m/s</text>
+</svg>

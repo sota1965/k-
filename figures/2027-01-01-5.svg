@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 241" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="バット速度を上げるトレーニング">
+<rect width="640" height="241" rx="14" fill="#f4f1e8"/>
+<text x="24" y="32" font-size="17" fill="#2b2924" font-weight="bold">バット速度を上げるトレーニング</text>
+<text x="24" y="62" font-size="14.5" fill="#2b2924" font-weight="bold">バット速度の向上率（%）の報告例</text>
+<text x="204" y="89" font-size="13" fill="#6f6a5e" text-anchor="end">±12%バット実打 12週</text>
+<rect x="214" y="74" width="300.0" height="19" rx="4" fill="#2e6f5e"/>
+<text x="522.0" y="89" font-size="14" fill="#2b2924" font-weight="bold">10</text>
+<text x="204" y="116" font-size="13" fill="#6f6a5e" text-anchor="end">重いバット中心 6週の例</text>
+<rect x="214" y="101" width="264.0" height="19" rx="4" fill="#31517d"/>
+<text x="486.0" y="116" font-size="14" fill="#2b2924" font-weight="bold">8.0〜8.8</text>
+<text x="204" y="143" font-size="13" fill="#6f6a5e" text-anchor="end">高校生 筋トレ 12週</text>
+<rect x="214" y="128" width="126.0" height="19" rx="4" fill="#6d4a7a"/>
+<text x="348.0" y="143" font-size="14" fill="#2b2924" font-weight="bold">3.2〜4.2</text>
+<text x="24" y="177" font-size="14.5" fill="#2b2924" font-weight="bold">ウォームアップは試合用バットの±12%以内が最速</text>
+<text x="24" y="203" font-size="13.5" fill="#6f6a5e">ドーナツリングや極端に重い／軽い道具は速度を落とした（総説）</text>
+</svg>
