@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="急性の精神的疲労とティーバッティング">
+<rect width="640" height="186" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">30分Stroop課題のあとのティー打撃（大学男子15名）</text>
+<rect x="24" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="54" width="188" height="7" rx="3" fill="#b3541e"/>
+<text x="118.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">主観的疲労 ↑</text>
+<text x="118.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">有意に高い</text>
+<text x="118.0" y="136" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">すべて p≤.005</text>
+<rect x="226" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="226" y="54" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="320.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">バット速度 差なし</text>
+<text x="320.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">p=.782</text>
+<text x="320.0" y="136" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">d=0.07</text>
+<rect x="428" y="54" width="188" height="86" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="428" y="54" width="188" height="7" rx="3" fill="#2e6f5e"/>
+<text x="522.0" y="92" font-size="16.5" fill="#2b2924" font-weight="bold" text-anchor="middle">接触精度 差なし</text>
+<text x="522.0" y="118" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">p≥.109</text>
+<text x="522.0" y="136" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">ばらつき p≥.383</text>
+<text x="24" y="162" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">身体的疲労感にも差なし。実戦の投球への対応とは別問題</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 218" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="トリガーポイント鍼通電 vs 経穴鍼通電RCT">
+<rect width="640" height="218" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">慢性腰痛：トリガーポイント群 vs 経穴群（60名・計10回）</text>
+<rect x="24" y="52" width="16" height="13" rx="3" fill="#2e6f5e"/>
+<text x="46" y="64" font-size="13.5" fill="#2b2924" font-weight="normal" text-anchor="start">トリガーポイント群</text>
+<rect x="189" y="52" width="16" height="13" rx="3" fill="#b9b2a2"/>
+<text x="211" y="64" font-size="13.5" fill="#2b2924" font-weight="normal" text-anchor="start">経穴群</text>
+<text x="24" y="90" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">残存トリガーポイント数（個）</text>
+<rect x="165" y="102" width="115.4" height="19" rx="4" fill="#2e6f5e"/>
+<text x="288.375" y="117" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">1.17</text>
+<text x="155" y="117" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">TP群</text>
+<rect x="165" y="129" width="322.5" height="19" rx="4" fill="#b9b2a2"/>
+<text x="495.4583333333333" y="144" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">3.27</text>
+<text x="155" y="144" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">経穴群</text>
+<text x="24" y="172" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">VASの低下はTP群が大きく、10回後の群間差 1.43点（95%CI 1.17〜1.70）</text>
+<text x="24" y="194" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">両群とも疼痛は低下。n=60と小さく、4週以降の持続は未確認</text>
+</svg>

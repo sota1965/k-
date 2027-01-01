@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="シャム鍼の設計と効果推定">
+<rect width="640" height="220" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">鍼 vs シャム穴への刺入シャム（慢性非特異性腰痛・14 RCT）</text>
+<text x="24" y="83" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">痛み (SMD)</text>
+<line x1="279.9" y1="78" x2="405.6" y2="78" stroke="#2e6f5e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="342.8" cy="78" r="7" fill="#2e6f5e"/>
+<text x="534" y="83" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">-0.70</text>
+<text x="24" y="123" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">機能 (SMD)</text>
+<line x1="317.0" y1="118" x2="423.3" y2="118" stroke="#2e6f5e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="370.2" cy="118" r="7" fill="#2e6f5e"/>
+<text x="534" y="123" font-size="13.5" fill="#2b2924" font-weight="bold" text-anchor="start">-0.53</text>
+<line x1="455.6" y1="52" x2="455.6" y2="132" stroke="#6f6a5e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="455.55555555555554" y="152" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">0</text>
+<text x="230" y="152" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">-1.4</text>
+<text x="520" y="152" font-size="12.5" fill="#6f6a5e" font-weight="normal" text-anchor="middle">0.4</text>
+<text x="24" y="174" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">← 鍼が優位。95%CI：痛み -1.09〜-0.31／機能 -0.86〜-0.20</text>
+<text x="24" y="196" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">非刺入シャムとは有意差なし（ただし1〜2件のみ）。確実性は低〜非常に低い</text>
+</svg>

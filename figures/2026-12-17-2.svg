@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="高校・大学野球選手のバッティング基礎資料">
+<rect width="640" height="382" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">バットスピード（延べ168名・ティーバッティング）</text>
+<rect x="132" y="71" width="400" height="22" rx="6" fill="#e7e1d2"/>
+<line x1="452" y1="60" x2="452" y2="98" stroke="#b3541e" stroke-width="3"/>
+<circle cx="324" cy="82" r="8" fill="#b3541e"/>
+<text x="132.00000000000003" y="118" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="middle">最小 25.8</text>
+<text x="324.00000000000006" y="60" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="middle">平均 30.6 m/s</text>
+<text x="451.9999999999999" y="60" font-size="14.5" fill="#b3541e" font-weight="bold" text-anchor="middle">Sランク 33.8以上</text>
+<text x="531.9999999999999" y="118" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="middle">最大 35.8</text>
+<text x="24" y="156" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">Sランクで跳ね上がる項目（Aランク → Sランク）</text>
+<text x="24" y="190" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">踏み出し足で投手方向へ蹴る力 (N)</text>
+<rect x="165" y="202" width="282.3" height="19" rx="4" fill="#b9b2a2"/>
+<text x="455.26444444444445" y="217" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">715.6</text>
+<text x="155" y="217" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">A</text>
+<rect x="165" y="229" width="330.7" height="19" rx="4" fill="#b3541e"/>
+<text x="503.7416666666667" y="244" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">838.5</text>
+<text x="155" y="244" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">S</text>
+<text x="24" y="276" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">投手側股関節のエネルギー生成 (J)</text>
+<rect x="165" y="288" width="217.7" height="19" rx="4" fill="#b9b2a2"/>
+<text x="390.67954545454546" y="303" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">134.9</text>
+<text x="155" y="303" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">A</text>
+<rect x="165" y="315" width="317.7" height="19" rx="4" fill="#b3541e"/>
+<text x="490.725" y="330" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">196.9</text>
+<text x="155" y="330" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">S</text>
+<text x="24" y="358" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">838.5N ≒ 85kgf。前足のブロッキングと前股関節出力が大きい（項目ごとに尺度が異なる）</text>
+</svg>

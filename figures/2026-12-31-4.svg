@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 328" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="フォームローリングと回復">
+<rect width="640" height="328" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">高強度下肢運動後48時間（男性24名）</text>
+<rect x="24" y="52" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="52" width="8" height="58" rx="4" fill="#b3541e"/>
+<text x="48" y="78" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">CK：24時間でピーク、48時間でも運動前より高い</text>
+<text x="48" y="99" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">時間効果あり</text>
+<path d="M 320 113 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="138" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="138" width="8" height="58" rx="4" fill="#31517d"/>
+<text x="48" y="164" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">TNF-α：24・48時間で運動前を下回る</text>
+<text x="48" y="185" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">時間効果あり</text>
+<path d="M 320 199 l 7 10 l -14 0 z" fill="#6f6a5e"/>
+<rect x="24" y="224" width="592" height="58" rx="12" fill="#fffdf8" stroke="#d8d2c2"/>
+<rect x="24" y="224" width="8" height="58" rx="4" fill="#2e6f5e"/>
+<text x="48" y="250" font-size="15.5" fill="#2b2924" font-weight="bold" text-anchor="start">フォームローリング vs シャム超音波：全指標で群間差なし</text>
+<text x="48" y="271" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="start">CK・TNF-α・垂直跳び・スクワット速度・RFD</text>
+<text x="24" y="304" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">回復を速めはしないが、生理過程を妨げる所見もなし。小規模・男性のみ</text>
+</svg>

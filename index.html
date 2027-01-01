@@ -32,6 +32,8 @@
   .title-ja{font-size:1.05rem;font-weight:700;margin:0 0 2px}
   .title-en{font-size:.85rem;color:var(--muted);margin:0 0 2px;word-break:break-word}
   .journal{font-size:.82rem;color:var(--muted);margin:0 0 10px}
+  .fig{margin:4px 0 6px}
+  .fig img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px}
   .sec{margin:10px 0 0}
   .sec h3{font-size:.8rem;color:var(--accent);margin:0 0 3px;letter-spacing:.05em}
   .sec p{margin:0;font-size:.92rem;white-space:pre-wrap}
@@ -110,6 +112,7 @@ function render(){
     if(p.title_ja) h += '<p class="title-ja">'+esc(p.title_ja)+'</p>';
     h += '<p class="title-en">'+esc(p.title_en)+'</p>';
     if(p.journal) h += '<p class="journal">'+esc(p.journal)+'</p>';
+    if(p.figure) h += '<div class="fig"><img src="'+esc(p.figure)+'" alt="図解：'+esc(p.title_ja||p.title_en)+'" loading="lazy"></div>';
     if(p.summary) h += '<div class="sec"><h3>概要</h3><p>'+esc(p.summary)+'</p></div>';
     if(p.findings) h += '<div class="sec"><h3>知見</h3><p>'+esc(p.findings)+'</p></div>';
     if(p.limitations) h += '<div class="sec"><h3>限界・注意点</h3><p>'+esc(p.limitations)+'</p></div>';

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 304" font-family="-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif" role="img" aria-label="高校野球選手の肩肘痛と自己評価・実測">
+<rect width="640" height="304" rx="14" fill="#f4f1e8"/>
+<text x="24" y="30" font-size="17" fill="#2b2924" font-weight="bold" text-anchor="start">痛みあり（24名）vs 痛みなし（52名）</text>
+<rect x="24" y="52" width="16" height="13" rx="3" fill="#b3541e"/>
+<text x="46" y="64" font-size="13.5" fill="#2b2924" font-weight="normal" text-anchor="start">痛みあり</text>
+<rect x="114" y="52" width="16" height="13" rx="3" fill="#b9b2a2"/>
+<text x="136" y="64" font-size="13.5" fill="#2b2924" font-weight="normal" text-anchor="start">痛みなし</text>
+<text x="24" y="90" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">投球パフォーマンス％評価</text>
+<rect x="165" y="102" width="247.8" height="19" rx="4" fill="#b3541e"/>
+<text x="420.78999999999996" y="117" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">69.8</text>
+<text x="155" y="117" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">あり</text>
+<rect x="165" y="129" width="285.4" height="19" rx="4" fill="#b9b2a2"/>
+<text x="458.42" y="144" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">80.4</text>
+<text x="155" y="144" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">なし</text>
+<text x="24" y="176" font-size="14.5" fill="#2b2924" font-weight="bold" text-anchor="start">J-KJOC（肩肘機能スコア）</text>
+<rect x="165" y="188" width="259.9" height="19" rx="4" fill="#b3541e"/>
+<text x="432.86" y="203" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">73.2</text>
+<text x="155" y="203" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">あり</text>
+<rect x="165" y="215" width="317.0" height="19" rx="4" fill="#b9b2a2"/>
+<text x="490.015" y="230" font-size="14" fill="#2b2924" font-weight="bold" text-anchor="start">89.3</text>
+<text x="155" y="230" font-size="13" fill="#6f6a5e" font-weight="normal" text-anchor="end">なし</text>
+<text x="24" y="258" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">自己評価は有意に低い（p=.004／p&lt;.001）。球速・遠投・メディシンボール等の</text>
+<text x="24" y="280" font-size="13.5" fill="#6f6a5e" font-weight="normal" text-anchor="start">実測には有意差なし。自己評価と実測の相関は小さい</text>
+</svg>
