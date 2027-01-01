@@ -20,7 +20,8 @@
       "評価",
       "心理的準備",
       "負荷管理",
-      "ナラティブレビュー"
+      "ナラティブレビュー",
+      "全文ベース"
     ],
     "url": "https://www.mdpi.com/2411-5142/11/4/448",
     "figure": "figures/2026-10-30-1.svg"
@@ -46,7 +47,8 @@
       "固有受容感覚",
       "傷害予防",
       "メタ解析",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://link.springer.com/article/10.1186/s12891-026-10677-4",
     "figure": "figures/2026-10-30-2.svg"
@@ -72,7 +74,8 @@
       "脳卒中",
       "嚥下障害",
       "リハビリテーション",
-      "ネットワークメタ解析"
+      "ネットワークメタ解析",
+      "全文ベース"
     ],
     "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1956095/abstract",
     "figure": "figures/2026-10-30-3.svg"
@@ -98,7 +101,8 @@
       "肘",
       "競技復帰",
       "野球",
-      "システマティックレビュー"
+      "システマティックレビュー",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42974970/",
     "figure": "figures/2026-11-06-1.svg"
@@ -124,7 +128,8 @@
       "肘",
       "前腕屈筋",
       "肉離れ",
-      "コホート研究"
+      "コホート研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42802907/",
     "figure": "figures/2026-11-06-2.svg"
@@ -150,7 +155,8 @@
       "握力",
       "球速",
       "肘",
-      "横断研究"
+      "横断研究",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42774560/",
     "figure": "figures/2026-11-06-3.svg"
@@ -176,7 +182,8 @@
       "腰椎椎間板ヘルニア",
       "腰痛",
       "メタ解析",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42967997/",
     "figure": "figures/2026-11-06-4.svg"
@@ -202,7 +209,8 @@
       "腎兪",
       "阿是穴",
       "血流",
-      "RCT"
+      "RCT",
+      "全文ベース"
     ],
     "url": "https://www.mdpi.com/2227-9032/14/21/3792",
     "figure": "figures/2026-11-06-5.svg"
@@ -228,7 +236,8 @@
       "体力テスト",
       "打撃",
       "筋力",
-      "探索的研究"
+      "探索的研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43019554/",
     "figure": "figures/2026-11-13-1.svg"
@@ -254,7 +263,8 @@
       "打者",
       "球種判別",
       "知覚",
-      "実験研究"
+      "実験研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43009748/",
     "figure": "figures/2026-11-13-2.svg"
@@ -280,7 +290,8 @@
       "肘",
       "前腕伸筋",
       "超音波",
-      "触診"
+      "触診",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43012146/",
     "figure": "figures/2026-11-13-3.svg"
@@ -306,7 +317,8 @@
       "筋肥大",
       "下半身",
       "S&C",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42994440/",
     "figure": "figures/2026-11-13-4.svg"
@@ -332,7 +344,8 @@
       "経皮的電気神経刺激",
       "ドライニードリング",
       "RCT",
-      "筋力"
+      "筋力",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43015184/",
     "figure": "figures/2026-11-13-5.svg"
@@ -358,7 +371,8 @@
       "体幹",
       "筋断面積",
       "バットヘッドスピード",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43055379/",
     "figure": "figures/2026-11-20-1.svg"
@@ -384,7 +398,8 @@
       "固有感覚",
       "投手",
       "VR",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43033812/",
     "figure": "figures/2026-11-20-2.svg"
@@ -409,7 +424,8 @@
       "傷害予防",
       "神経筋トレーニング",
       "メタ解析",
-      "RCT"
+      "RCT",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43049859/",
     "figure": "figures/2026-11-20-3.svg"
@@ -433,7 +449,8 @@
       "ユース",
       "筋力トレーニング",
       "スコーピングレビュー",
-      "傷害予防"
+      "傷害予防",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43052581/",
     "figure": "figures/2026-11-20-4.svg"
@@ -459,7 +476,8 @@
       "鍼",
       "推拿",
       "リハビリテーション",
-      "レビュー"
+      "レビュー",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43048314/",
     "figure": "figures/2026-11-20-5.svg"
@@ -484,7 +502,8 @@
       "打球初速",
       "カフェイン",
       "エナジードリンク",
-      "クロスオーバー試験"
+      "クロスオーバー試験",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43094220/",
     "figure": "figures/2026-11-26-1.svg"
@@ -510,7 +529,8 @@
       "画像診断",
       "腱板",
       "SLAP",
-      "レビュー"
+      "レビュー",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43062460/",
     "figure": "figures/2026-11-26-2.svg"
@@ -534,7 +554,8 @@
       "ストレッチ",
       "傷害予防",
       "メタ解析",
-      "系統的レビュー"
+      "系統的レビュー",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43066902/",
     "figure": "figures/2026-11-26-3.svg"
@@ -560,7 +581,8 @@
       "経皮的電気刺激",
       "トリガーポイント",
       "テニス",
-      "RCT"
+      "RCT",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43080799/",
     "figure": "figures/2026-11-26-4.svg"
@@ -586,7 +608,8 @@
       "ASHテスト",
       "思春期",
       "競技復帰",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43069560/",
     "figure": "figures/2026-11-26-5.svg"
@@ -612,7 +635,8 @@
       "球速",
       "肩",
       "肘",
-      "コホート研究"
+      "コホート研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42925023/",
     "figure": "figures/2026-12-03-1.svg"
@@ -638,7 +662,8 @@
       "肩",
       "肘",
       "球速",
-      "バイオメカニクス"
+      "バイオメカニクス",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42276517/",
     "figure": "figures/2026-12-03-2.svg"
@@ -664,7 +689,8 @@
       "OCD",
       "股関節",
       "傷害予防",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42297181/",
     "figure": "figures/2026-12-03-3.svg"
@@ -689,7 +715,8 @@
       "鍼",
       "トリガーポイント",
       "疼痛",
-      "メタ解析"
+      "メタ解析",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43114956/",
     "figure": "figures/2026-12-03-4.svg"
@@ -714,7 +741,8 @@
       "RIR",
       "RPE",
       "自己調節",
-      "クロスオーバー研究"
+      "クロスオーバー研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43034269/",
     "figure": "figures/2026-12-03-5.svg"
@@ -740,7 +768,8 @@
       "UCL",
       "球速",
       "少年野球",
-      "記述研究"
+      "記述研究",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43160315/",
     "figure": "figures/2026-12-10-1.svg"
@@ -765,7 +794,8 @@
       "傷害予防",
       "モニタリング",
       "質問票",
-      "前向きコホート"
+      "前向きコホート",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43131321/",
     "figure": "figures/2026-12-10-2.svg"
@@ -790,7 +820,8 @@
       "筋肥大",
       "トレーニング量",
       "セット数",
-      "メタ解析"
+      "メタ解析",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43155272/",
     "figure": "figures/2026-12-10-3.svg"
@@ -816,7 +847,8 @@
       "衝撃波",
       "トリガーポイント",
       "メタ解析",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157596/",
     "figure": "figures/2026-12-10-4.svg"
@@ -841,7 +873,8 @@
       "陸上競技",
       "神経筋トレーニング",
       "RCT",
-      "機械学習"
+      "機械学習",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43142587/",
     "figure": "figures/2026-12-10-5.svg"
@@ -866,7 +899,8 @@
       "球速",
       "腰骨盤",
       "バイオフィードバック",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://onlinelibrary.wiley.com/doi/10.1111/sms.70414",
     "figure": "figures/2026-12-17-1.svg"
@@ -891,7 +925,8 @@
       "バットスピード",
       "股関節",
       "地面反力",
-      "バイオメカニクス"
+      "バイオメカニクス",
+      "抄録ベース"
     ],
     "url": "https://doi.org/10.5432/jjpehss.66-26085",
     "figure": "figures/2026-12-17-2.svg"
@@ -916,7 +951,8 @@
       "球速",
       "UCL",
       "傷害リスク",
-      "プレプリント"
+      "プレプリント",
+      "全文ベース"
     ],
     "url": "https://arxiv.org/abs/2612.22900v1",
     "figure": "figures/2026-12-17-3.svg"
@@ -941,7 +977,8 @@
       "鍼通電",
       "トリガーポイント",
       "経穴",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43182507/",
     "figure": "figures/2026-12-17-4.svg"
@@ -967,7 +1004,8 @@
       "スクワット",
       "バイオフィードバック",
       "左右対称性",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198393/",
     "figure": "figures/2026-12-17-5.svg"
@@ -993,7 +1031,8 @@
       "肘",
       "球速",
       "自己評価",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://doi.org/10.1016/j.asmart.2026.11.009",
     "figure": "figures/2026-12-24-1.svg"
@@ -1019,7 +1058,8 @@
       "外反トルク",
       "IMU",
       "球速",
-      "ワークロード"
+      "ワークロード",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43217923/",
     "figure": "figures/2026-12-24-2.svg"
@@ -1044,7 +1084,8 @@
       "打撃",
       "精神的疲労",
       "スイング速度",
-      "クロスオーバー"
+      "クロスオーバー",
+      "抄録ベース"
     ],
     "url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.2009817/full",
     "figure": "figures/2026-12-24-3.svg"
@@ -1069,7 +1110,8 @@
       "疼痛",
       "アンブレラレビュー",
       "バイアスリスク",
-      "有害事象"
+      "有害事象",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43224359/",
     "figure": "figures/2026-12-24-4.svg"
@@ -1094,7 +1136,8 @@
       "保存療法",
       "競技復帰",
       "バランス",
-      "系統的レビュー"
+      "系統的レビュー",
+      "全文ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43203399/",
     "figure": "figures/2026-12-24-5.svg"
@@ -1119,7 +1162,8 @@
       "球速",
       "CMJ",
       "ワークロード",
-      "縦断研究"
+      "縦断研究",
+      "抄録ベース"
     ],
     "url": "https://www.ovid.com/jnls/nsca-jscr/fulltext/10.1519/jsc.0000000000005602~longitudinal-modeling-of-pitching-workload-and",
     "figure": "figures/2026-12-31-1.svg"
@@ -1144,7 +1188,8 @@
       "乳酸",
       "HRV",
       "回復",
-      "クロスオーバー"
+      "クロスオーバー",
+      "抄録ベース"
     ],
     "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1994174/full",
     "figure": "figures/2026-12-31-2.svg"
@@ -1170,7 +1215,8 @@
       "CMJ",
       "膝",
       "足関節",
-      "横断研究"
+      "横断研究",
+      "抄録ベース"
     ],
     "url": "https://www.ovid.com/jnls/nsca-jscr/fulltext/10.1519/jsc.0000000000005788~altered-lower-limb-coordination-and-mechanical-energy",
     "figure": "figures/2026-12-31-3.svg"
@@ -1195,7 +1241,8 @@
       "回復",
       "炎症",
       "筋損傷",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://www.ovid.com/jnls/nsca-jscr/fulltext/10.1519/jsc.0000000000005741~effects-of-foam-rolling-on-the-post-resistance-exercise",
     "figure": "figures/2026-12-31-4.svg"
@@ -1220,7 +1267,8 @@
       "腰痛",
       "シャム鍼",
       "メタ解析",
-      "RCT"
+      "RCT",
+      "抄録ベース"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43245815/",
     "figure": "figures/2026-12-31-5.svg"

@@ -615,7 +615,8 @@ function detailHtml(p, opts){
   return h;
 }
 function relatedPapers(p){
-  const mine = new Set(p.tags || []);
+  // 全文／抄録タグは絞り込み用。関連論文の共通タグ判定には使わない
+  const mine = new Set((p.tags || []).filter(t => t !== "全文ベース" && t !== "抄録ベース"));
   if(!mine.size) return [];
   return papers.filter(q => q.id !== p.id)
     .map(q => ({ paper: q, shared: (q.tags||[]).filter(t => mine.has(t)) }))
